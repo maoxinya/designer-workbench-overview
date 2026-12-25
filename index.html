@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>设计师工作台 · 产品总览</title>
 <style>*{box-sizing:border-box}html{--blue:#105eea;--ink:#0c1e39;--light:#4d617c;--line:#dce4ee;--nav:clamp(64px,5.1vw,84px);scroll-padding-top:var(--nav);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}body,h1,h2,h3,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;transition:color .2s,background .24s,transform .24s}button{background:none;padding:0;border:0}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid #619cff;outline-offset:4px}svg{vertical-align:middle}a:hover,button:hover{color:var(--blue)}.ico{width:1.24em;height:1.24em;flex:none}a:hover .ico{transform:translateX(3px)}.ico{transition:transform .24s}img{display:block;width:100%}[hidden]{display:none!important}
-.top{position:sticky;top:0;height:var(--nav);z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(18px);box-shadow:0 1px 0 #233d6812}.bar,.brand,.showcase,.primary,nav,.related,.picks,.steps{display:flex;align-items:center}.bar{justify-content:space-between;gap:18px;width:min(92%,1840px);height:100%;margin:auto;white-space:nowrap}.brand{font-size:clamp(18px,1.45vw,28px);font-weight:680;letter-spacing:-.04em;gap:.46em}.brand svg{width:1.72em}.bar nav{height:100%;gap:clamp(14px,2.04vw,48px);color:#314259;font-size:clamp(14px,1.04vw,20px);font-weight:515}.bar nav a{position:relative;height:100%;display:flex;align-items:center}.bar [aria-current]{color:var(--blue)}.bar [aria-current]:after{position:absolute;content:"";height:2px;background:currentColor;bottom:0;left:0;right:0}.showcase{gap:.32em;color:var(--blue);background:#eaf2ff;padding:.62em 1.08em .62em .85em;border-radius:2em;font-size:clamp(13px,1vw,18px);font-weight:570}.showcase:hover{background:#dbeaff}.showcase svg{width:1.04em}#hamburger{display:none}
+.top{position:sticky;top:0;height:var(--nav);z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(18px);box-shadow:0 1px 0 #233d6812}.bar,.brand,.showcase,.primary,nav,.related,.picks,.steps{display:flex;align-items:center}.bar{justify-content:space-between;gap:18px;width:min(92%,1840px);height:100%;margin:auto;white-space:nowrap}.brand{font-size:clamp(18px,1.45vw,28px);font-weight:680;letter-spacing:-.04em;gap:.46em}.brand svg{width:1.72em}.brand img.logo{width:2.18em;height:2.18em;object-fit:contain;flex:none;display:block}.bar nav{height:100%;gap:clamp(14px,2.04vw,48px);color:#314259;font-size:clamp(14px,1.04vw,20px);font-weight:515}.bar nav a{position:relative;height:100%;display:flex;align-items:center}.bar [aria-current]{color:var(--blue)}.bar [aria-current]:after{position:absolute;content:"";height:2px;background:currentColor;bottom:0;left:0;right:0}.showcase{gap:.32em;color:var(--blue);background:#eaf2ff;padding:.62em 1.08em .62em .85em;border-radius:2em;font-size:clamp(13px,1vw,18px);font-weight:570}.showcase:hover{background:#dbeaff}.showcase svg{width:1.04em}#hamburger{display:none}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#eaf2fd;height:clamp(460px,min(45vw,100svh - var(--nav)),1020px);display:flex;align-items:center}.backdrop{position:absolute;inset:0;z-index:-1;transform:translateY(var(--parallax,0));animation:arrive 1.4s cubic-bezier(.22,.64,.22,1)}.backdrop img{height:100%;object-fit:fill}.intro{margin-left:7vw;margin-top:-1.6vw;animation:rise .9s both}.intro h1,.lede h1{font-size:clamp(48px,4.55vw,116px);font-weight:685;letter-spacing:-.046em;line-height:1.16}.intro p{font-size:clamp(19px,1.68vw,46px);font-weight:485;letter-spacing:.01em;margin:1.05em 0 1.68em;color:#283f5e}.primary{display:inline-flex;border-radius:40px;background:var(--blue);color:#fff;font-weight:560;font-size:clamp(15px,1.16vw,24px);gap:.86em;padding:.94em 1.52em;box-shadow:0 6px 21px #1b62eb23}.primary:hover{background:#034bcc;color:white;transform:translateY(-2px)}.hot,#mark{display:grid;place-items:center;position:absolute;left:67.45%;top:66.38%;width:clamp(35px,2.75vw,58px);height:auto;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid #fff9;border-radius:50%;background:#136bff33;box-shadow:0 0 15px #1374ff62}.hot i,#mark:before{content:"";width:43%;aspect-ratio:1;background:#1975ff;box-shadow:0 0 0 3px white,0 0 15px #0e5df1;border-radius:50%}.hot:after,#mark:after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid #fff;animation:pulse 2.3s infinite}.hot:hover{background:#347fff9e}.scroll{position:absolute;left:calc(50% - 22px);bottom:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#ffffffb0}
 @keyframes pulse{from{scale:.8;opacity:1}to{scale:1.8;opacity:0}}@keyframes rise{from{opacity:0;transform:translateY(14px)}}@keyframes arrive{from{opacity:.5;transform:scale(1.035)}}
 .content{width:min(85%,1520px);margin:auto}.page{padding:clamp(75px,7.3vw,145px) 0}.tag{font-size:clamp(15px,1.14vw,21px);color:var(--blue);font-weight:610;letter-spacing:.05em;margin-bottom:1em}.page h2,.end h2{font-size:clamp(34px,3.08vw,60px);letter-spacing:-.045em;line-height:1.28;font-weight:650}.sub,.chapter p,.talk p,.lede p,.caption p,.end p{color:var(--light);font-size:clamp(16px,1.24vw,23px);line-height:1.85;margin-top:1em;text-wrap:pretty}
@@ -853,7 +853,7 @@ html:has(#home:not([hidden])){scroll-padding-top:0;scroll-snap-type:y proximity}
 }
 @media(max-width:360px){.ar-switch button{padding:.55em .7em}.ar-read{min-height:143px}}
 @media(prefers-reduced-motion:reduce){#ar-map .ar-pulse{display:none}#ar-map *{transition:none!important}}
-/* 红旗案例各自占一屏，数据与图均可离线查看。 */
+/* 典型案例各自占一屏，数据与图均可离线查看。 */
 #impact{background:linear-gradient(#eaf0f8,#fafcff 55%,#f2f6fc)}
 #adoption{background:linear-gradient(#f2f6fc,#f7faff 54%,#eaf0f8)}
 .hq-wrap{width:min(var(--wide),max(1050px,160svh));font-variant-numeric:tabular-nums}
@@ -1071,11 +1071,11 @@ html:has(#hq-dialog[open]){overflow:hidden}
 <symbol id="play" viewBox="0 0 24 24"><path d="M6 5Q6 2 9 4L20 11Q22 12 20 13L9 20Q6 22 6 19Z" fill="currentColor"/></symbol>
 </defs></svg>
 <header class="top"><div class="bar">
-<a class="brand" href="#home"><svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="brandfill" x1="0" x2=".95" y1="0" y2="1"><stop stop-color="#35b6ff"/><stop offset="1" stop-color="#0548ea"/></linearGradient></defs><rect width="36" height="36" rx="11" fill="url(#brandfill)"/><path d="M6 21 21 6h6L14 19l-6 3Zm2 5L27 11l3 2-10 10-8 4Zm7 3 13-10-4 7Z" fill="#fff"/></svg>设计师工作台</a>
+<a class="brand" href="#home"><img class="logo mascot" src="assets/img/logo_0.webp" alt="" decoding="async">设计师工作台</a>
 <nav id="navigation" aria-label="产品导航">
 <div class="nav-strip">
 <span id="glider" aria-hidden="true"></span>
-<a href="#home">总览</a><a href="#concept">产品理念</a><a href="#pathway">产品演进</a><a href="#impact">红旗应用</a><a href="#architecture">产品架构</a>
+<a href="#home">总览</a><a href="#concept">产品理念</a><a href="#pathway">产品演进</a><a href="#impact">研发应用</a><a href="#architecture">产品架构</a>
 <button id="allProducts" aria-controls="centers" aria-expanded="false">产品中心<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 <div id="centers" hidden></div></nav>
@@ -1175,12 +1175,12 @@ html:has(#hq-dialog[open]){overflow:hidden}
    <div class="proofline">已梳理 <b>1,000+</b> 个零件、<b>5 万+</b> 条要素</div>
   </li>
  </ol>
- <p class="source">＊操作指导数量取自《红旗研发·转型历程回顾》2023—2024 年历史示意数据。</p>
+ <p class="source">＊操作指导数量取自《研发转型历程回顾》2023—2024 年历史示意数据。</p>
 </section>
 <section id="impact" class="act hq-case" aria-labelledby="hq-heading">
  <div class="hq-wrap">
   <header class="hq-top">
-   <div><div class="hq-chapter">红旗应用成效 <b>01 / 02</b></div>
+   <div><div class="hq-chapter">研发应用成效 <b>01 / 02</b></div>
     <h2 id="hq-heading">项目上线后，<span>时间省在哪儿？</span></h2>
    </div>
    <div class="hq-date">2023 — 2024　·　历史示意数据</div>
@@ -1216,7 +1216,7 @@ html:has(#hq-dialog[open]){overflow:hidden}
       </g>
      </svg>
      <div id="hq-objects">
-      <img src="assets/img/png_1.png" alt="红旗整车" class="hq-current" draggable="false" loading="lazy">
+      <img src="assets/img/png_1.png" alt="整车示意" class="hq-current" draggable="false" loading="lazy">
       <img src="assets/img/png_2.png" alt="动力总成" aria-hidden="true" draggable="false" loading="lazy">
       <img src="assets/img/png_3.png" alt="创新座舱" aria-hidden="true" draggable="false" loading="lazy">
      </div>
@@ -1231,10 +1231,10 @@ html:has(#hq-dialog[open]){overflow:hidden}
    <button data-census="1"><span>知识积累 <i>↗</i></span><strong>3 万+<small> 份操作指导</small></strong><em>1,000+ 个结构化模板</em></button>
    <button data-census="2"><span>数据积累 <i>↗</i></span><strong>30 万+<small> 条对标车信息</small></strong><em>覆盖 150+ 辆对标样车</em></button>
   </div>
-  <div class="hq-foot"><p>《红旗研发·转型历程回顾》　各类项目汇总，切换图片仅展示项目类型。</p><a href="#adoption">查看上线使用情况 ↓</a></div>
+  <div class="hq-foot"><p>《研发转型历程回顾》　各类项目汇总，切换图片仅展示项目类型。</p><a href="#adoption">查看上线使用情况 ↓</a></div>
  </div>
  <dialog id="hq-dialog" aria-labelledby="hq-detail-title">
-  <div class="hq-dialog-head"><div><h3 id="hq-detail-title">红旗研发应用成效</h3><p>2023 — 2024　·　历史示意数据</p></div><button aria-label="关闭数据明细" id="hq-close">×</button></div>
+  <div class="hq-dialog-head"><div><h3 id="hq-detail-title">研发应用成效</h3><p>2023 — 2024　·　历史示意数据</p></div><button aria-label="关闭数据明细" id="hq-close">×</button></div>
   <div class="hq-dialog-tabs" role="group" aria-label="数据分类">
    <button data-report="0">项目交付</button><button data-report="1">知识积累</button><button data-report="2">数据积累</button><button data-report="3">效能提升</button>
   </div>
@@ -1247,8 +1247,8 @@ html:has(#hq-dialog[open]){overflow:hidden}
    <div><div class="hq-chapter">上线使用情况 <b>02 / 02</b></div>
     <h2 id="hq-usage-title">每天有多少人登录工作台？</h2></div>
    <div class="hq-teams" role="group" aria-label="切换研发团队">
-    <button type="button" data-team="0" aria-pressed="true">红旗研发</button>
-    <button type="button" data-team="1" aria-pressed="false">中汽新能</button>
+    <button type="button" data-team="0" aria-pressed="true">研发团队 A</button>
+    <button type="button" data-team="1" aria-pressed="false">研发团队 B</button>
    </div>
   </header>
   <div class="hq-growth">
@@ -2951,7 +2951,7 @@ window.renderCenter=(view,p)=>{
  const find=(key)=>[...first.querySelectorAll('[data-'+key+']')];
  const press=(list,n)=>list.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===n)));
  const fmt=n=>n.toLocaleString('zh-CN');
- // 《红旗研发·转型历程回顾》2023 至 2024 年示意数据。不同单位不作加总。
+ // 《研发转型历程回顾》2023 至 2024 年示意数据。不同单位不作加总。
  const reports=[
   [['项目数','300 个'],['任务数','200,000+ 项'],['过程问题','100,000+ 个'],['售后问题','1,000+ 个'],['试验数据','10 TB'],['仿真数据','30 TB'],['结构化文档','50,000+ 份']],
   [['操作指导','30,000+ 份'],['结构化模板','1,000+ 个'],['最佳实践','30,000+ 个'],['FMEA 基础数据','200,000+ 条'],['业务对象','300+ 个'],['逻辑实体','1,000+ 个'],['数据分析资产','300+ 个'],['指标数据资产','500+ 个']],
@@ -3010,7 +3010,7 @@ window.renderCenter=(view,p)=>{
  speed(0,false);
  // 月份从 start 起连续排列。空值不补零，不从图中曲线反推人数。
  const teams=[
-  {name:'红旗研发',color:'#c42542',start:[2023,5],limit:12000,step:3000,
+  {name:'研发团队 A',color:'#c42542',start:[2023,5],limit:12000,step:3000,
    values:[1202,1288,1535,2693,2833,3312,3648,3408,
     3465,4006,4324,4581,4817,4862,4715,6221,6053,6523,6888,9317,
     9100,8645,8679,8772,9910,9550,8896,9905,8977,9911,8878,9896,
@@ -3019,7 +3019,7 @@ window.renderCenter=(view,p)=>{
    keys:[13,19,25,37,38],labels:[0,7,13,19,25,29,38],small:[0,19,38],
    ticks:[0,7,13,19,25,31,38],short:[0,10,20,30,38],
    note:''},
-  {name:'中汽新能',color:'#b77405',start:[2025,4],limit:600,step:150,
+  {name:'研发团队 B',color:'#b77405',start:[2025,4],limit:600,step:150,
    values:[18,23,29,48,131,122,158,224,264,226,252,285,273,274,330,290],
    goals:{},reference:500,from:12,
    keys:[0,8,14,15],labels:[0,4,8,11,14,15],small:[0,8,14],
@@ -4027,7 +4027,7 @@ html{--nav:48px}.pc-bar{display:flex;justify-content:space-between;width:90%;gap
 \u003cdiv class="pc-metric pc-reveal">\u003ch3>过程管控\u003c/h3>\u003cstrong>20\u003csup>万+\u003c/sup>\u003c/strong>\u003cspan>项研发任务\u003c/span>\u003cp>项目经理从里程碑看到具体任务，知道哪里受阻、谁在负责、下一步该协调哪个专业。\u003c/p>\u003c/div>
 \u003cdiv class="pc-metric pc-reveal">\u003ch3>知识沉淀\u003c/h3>\u003cstrong>5\u003csup>万+\u003c/sup>\u003c/strong>\u003cspan>份结构化文档\u003c/span>\u003cp>图纸、试验记录和文档留在项目里。下一次编制任务书时，设计师能直接选用历史章节。\u003c/p>\u003c/div>
 \u003c/div>
-\u003cdiv class="pc-origin">红旗研发应用规模 · 据 2023—2024 年转型回顾材料，按量级展示\u003c/div>
+\u003cdiv class="pc-origin">研发应用规模 · 据 2023—2024 年转型回顾材料，按量级展示\u003c/div>
 \u003cdiv class="pc-ending">\u003cp>让每一次研发，都站在上一次的肩膀上。\u003c/p>
 \u003ca href="#demo" data-step="17">看下一次作业如何复用 \u003csvg class="ic">\u003cuse href="#i-right"/>\u003c/svg>\u003c/a>\u003c/div>
 \u003c/div>\u003c/section>
