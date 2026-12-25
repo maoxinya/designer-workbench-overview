@@ -196,36 +196,7 @@ html:has(#home:not([hidden])){scroll-padding-top:0;scroll-snap-type:y proximity}
 .overline{display:flex;align-items:center;justify-content:center;gap:.72em;font-weight:550;font-size:var(--ov-label);letter-spacing:.12em;color:#39537b}
 .overline:before,.overline:after{content:"";width:2.5em;height:1px;background:linear-gradient(90deg,transparent,#7d9cc9)}
 .overline:after{transform:rotate(180deg)}
-.opening{background:radial-gradient(ellipse at 50% 20%,white 2%,#f8f9fb 38%,#e8edf5 83%,#f3f5f9);text-align:center;gap:clamp(34px,6.35svh,84px)}
-.opening:before{content:'';position:absolute;inset:51% -25% auto;height:70%;border-radius:50%;border-top:1px solid #fff;box-shadow:0 -22px 90px #91b3dd32;background:linear-gradient(#d9e6f9b0,transparent 67%);z-index:-1}
-#headline{font-size:var(--ov-hero);font-weight:620;line-height:1.26;letter-spacing:-.028em;margin:.4em 0 .34em;padding-left:.45em}
 .act header :is(h1,h2) span{color:#165edf;background:linear-gradient(108deg,#1743ac,#1766ee 58%,#3493ed);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.opening-title p{font-size:clamp(15px,1.14vw,18px);line-height:1.65;letter-spacing:.01em;color:var(--muted)}
-.arc{width:min(90%,1570px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.75vw,40px);perspective:1400px;padding:0 .8vw}
-.challenge{position:relative;display:flex;align-items:center;flex-direction:column;justify-content:center;min-width:0;text-align:center;isolation:isolate;background:linear-gradient(150deg,#fff 0%,#ffffffa0 52%,#f6faffde);box-shadow:inset 0 1px 0 #fff,0 22px 45px -23px #46649654,0 3px 7px #324e8110;border:1px solid white;border-radius:clamp(20px,2.2vw,42px);padding:clamp(10px,1.85svh,28px) 6px clamp(23px,3.9svh,52px);transform:var(--pose,translateY(-1svh));transition:transform .5s cubic-bezier(.2,.72,.15,1),box-shadow .35s}
-.challenge:first-child{--pose:rotateY(10deg) rotateZ(-2.3deg) translateY(2svh)}
-.challenge:last-child{--pose:rotateY(-10deg) rotateZ(2.3deg) translateY(2svh)}
-.challenge:before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(ellipse at 50% 37%,#bad6ff73,transparent 66%);z-index:-1}
-.challenge:after{content:"+";position:absolute;right:6%;top:7%;width:1.55em;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:#fff;color:#394e71;font:500 clamp(15px,1.1vw,18px)/1 Arial;box-shadow:0 1px 5px #29476720;transition:transform .35s}
-.challenge[aria-expanded=true]:after{transform:rotate(45deg);background:#244c91;color:white}
-.challenge:is(:hover,:focus-visible,[aria-expanded=true]){color:var(--ink);transform:translateY(-1.5svh) translateZ(10px);box-shadow:0 26px 60px -26px #4472bf80;z-index:2}
-.figure{width:96%;height:clamp(126px,min(24svh,16vw),300px);overflow:visible}
-.copy{display:grid;gap:.55em;justify-items:center}
-.copy strong{font-size:var(--ov-card);line-height:1.35;font-weight:590;letter-spacing:-.015em}
-.copy span{color:var(--muted);font-size:clamp(13px,.97vw,15px);line-height:1.7}
-.voice{position:absolute;inset:0 0 33%;display:grid;align-items:center;padding:9% 13% 3%;border-radius:inherit;font-size:clamp(15px,1.17vw,19px);line-height:1.72;text-align:left;font-weight:500;color:#19468d;background:linear-gradient(#f2f7ff,#edf5ff 87%,transparent);animation:rise .32s both}
-.challenge[aria-expanded=true] .figure{visibility:hidden}
-.upper{animation:drift 4.2s ease-in-out infinite}
-.lower{animation:drift 4.2s ease-in-out infinite reverse;animation-delay:-2.1s}
-.plane{animation:collide 3.4s ease-in-out infinite}
-.pile{animation:bury 4s ease-in-out infinite}
-.buried{animation:escape 4s ease-in-out infinite}
-.searchglass{animation:look 4s ease-in-out infinite}
-@keyframes drift{0%,100%{transform:translate(0,0)}45%,65%{transform:translate(21px,-8px)}}
-@keyframes collide{0%,100%{transform:translate(-23px,4px)}38%,51%{transform:translate(6px,-2px)}46%{transform:translate(1px,0)}70%{transform:translate(-10px,13px)}}
-@keyframes bury{40%,55%{transform:translateY(-14px)}}
-@keyframes escape{40%,55%{transform:translate(-25px,-5px)}}
-@keyframes look{42%{transform:translate(-54px,-19px)}70%{transform:translate(-28px,9px)}}
 .advance{display:flex;align-items:center;justify-content:center;gap:.84em;font-size:var(--ov-action);font-weight:510;color:#374259}
 .advance span{border-radius:50%;width:2.3em;height:2.3em;display:grid;place-items:center;font:500 1.12em Arial;box-shadow:var(--glass);background:#ffffffad;transition:transform .3s}
 .advance:hover span{transform:translateY(4px)}
@@ -270,27 +241,19 @@ html:has(#home:not([hidden])){scroll-padding-top:0;scroll-snap-type:y proximity}
 .source{width:var(--wide);font-size:var(--ov-note);line-height:1.6;color:#637084;margin-top:1.28em}
 @media(min-width:2000px){.automobile{mask-image:radial-gradient(ellipse 56% 58% at 50% 50%,black 70%,transparent)}}
 @media(min-width:761px) and (max-height:710px){
- .opening{gap:5.3svh}.act{padding-bottom:20px}.visual{min-height:40svh}.vision{gap:3.1svh}
+ .act{padding-bottom:20px}.visual{min-height:40svh}.vision{gap:3.1svh}
  .path{margin-top:4.9svh}.gateway{margin-top:3.6svh}.path li{padding-top:16px}.path p{margin-bottom:8px}
  .source{margin-top:.8em}
 }
 @media(max-width:1020px){
- #home{--wide:91%}.arc{width:96%}.copy span{font-size:12px}.visual h2{font-size:clamp(27px,3.65vw,33px)}
+ #home{--wide:91%}.visual h2{font-size:clamp(27px,3.65vw,33px)}
  .change-line{gap:.55em}.change-line i{width:6vw}.currents{padding-inline:1%}
  .path p{font-size:14px}.path li{padding-right:6%}.proofline b{font-size:1.18em}
 }
 @media(max-width:760px){
  html:has(#home:not([hidden])){scroll-snap-type:none}
  #home{--wide:89%}.act{padding:calc(var(--nav) + 12px) 0 24px}
- .opening{gap:clamp(21px,3.7svh,38px)}#headline{font-size:clamp(29px,8.2vw,43px);padding-left:0;line-height:1.28}
- #headline span,.roadmap h2 span{display:block}.opening-title p{font-size:clamp(13px,3.28vw,15px);letter-spacing:0}
- .overline{font-size:12px}.arc{width:min(92%,520px);grid-template-columns:1fr;gap:12px;padding:0}
- .challenge,.challenge:is(:hover,:focus-visible,[aria-expanded=true]){transform:none;flex-direction:row;text-align:left;border-radius:20px;min-height:clamp(102px,14.6svh,150px);padding:6px 9% 6px 0}
- .challenge:before{background:radial-gradient(ellipse 47% 100% at 15% 48%,#c7dfff99,transparent)}
- .figure{width:39%;height:auto;transform:scale(1.16);flex:none}
- .copy{justify-items:start;width:59%;gap:.24em}.copy strong{font-size:clamp(17px,4.5vw,21px)}
- .copy span{font-size:clamp(13px,3.2vw,14px);line-height:1.5}.challenge:after{right:3.3%;top:calc(50% - .78em);font-size:15px;z-index:2}
- .voice{inset:0;padding:5% 14% 5% 7%;background:#edf5ff;font-size:15px}
+ .overline{font-size:12px}.roadmap h2 span{display:block}
  .vision{gap:29px}.visual{min-height:0;flex-direction:column;align-items:center}
  .visual .overline{justify-content:center}.visual .overline:before{display:block}
  .visual h2{font-size:clamp(24px,6.4vw,35px);line-height:1.38;text-align:center;padding-left:.52em}
@@ -441,6 +404,221 @@ html:has(#home:not([hidden])){scroll-padding-top:0;scroll-snap-type:y proximity}
 .cf-check{display:flex;align-items:center;justify-content:space-between;padding:12px}
 .cf-check:not(:last-child):after{content:'↓';right:calc(50% - 13px);top:100%;line-height:17px}
 }
+
+.unit-guide{margin-top:2em;border-radius:20px;background:#f4f7fc;padding:0 clamp(18px,2.4vw,38px);color:#18375e}
+.unit-guide summary{display:flex;align-items:center;gap:1em;font-size:clamp(15px,1.25vw,20px);padding:1.4em 0;font-weight:560;cursor:pointer;list-style:none}
+.unit-guide summary::-webkit-details-marker{display:none}
+.unit-guide summary span{margin-left:auto;color:#547096;font-size:.83em;font-weight:420}
+.unit-guide summary:after{content:'＋';color:#145ede}
+.unit-guide[open] summary:after{content:'−'}
+.unit-guide p,.unit-guide dl{font-size:clamp(14px,1.03vw,17px);line-height:1.75}
+.unit-guide dl{display:grid;grid-template-columns:1fr 1fr;gap:1em 3em;padding:1em 0 2em;margin:0}
+.unit-guide dl div{display:flex;gap:1em}
+.unit-guide dt{color:#145ede;white-space:nowrap;font-weight:580}
+.unit-guide dd{margin:0;color:#435574}
+@media(max-width:820px){.unit-guide dl{grid-template-columns:1fr}.unit-guide summary span{display:none}.unit-guide summary:after{margin-left:auto}.scene .unit-map{width:108%;margin-left:-4%}}
+/* 业务单元全景。四列保持原材料的空间顺序，窄屏按业务顺序阅读。 */
+#detail .biz-area{width:min(94vw,1660px);padding-top:0}
+#detail .biz-area>.center-high,#detail .biz-area>.case-media{width:min(100%,1380px);margin-inline:auto}
+.bm-root{--bm-blue:#215db0;--bm-gold:#a36b08;--bm-soft:#e9eff8;--bm-muted:#61748f;--bm-head:50px;--bm-row:clamp(43px,6.1vh,59px);--bm-row-last:clamp(76px,10vh,96px);--bm-rows:repeat(6,var(--bm-row)) var(--bm-row-last);color:#17334f;font-variant-numeric:tabular-nums}
+.bm-lead{padding:clamp(22px,3.1vh,36px) 1.6% 18px;text-align:left}
+.bm-root .bm-lead h1{font-size:clamp(25px,2.5vw,42px);letter-spacing:-.028em;line-height:1.25;font-weight:610;margin:0 0 .54em;color:#142b47}
+.bm-lead h1 span{background:linear-gradient(105deg,#185cb6,#0a7e79);color:#205eaa;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.bm-root .bm-lead p{font-size:clamp(13px,1.03vw,16px);line-height:1.65;margin:0;color:#54667d;max-width:99%}
+.bm-board{border-radius:26px;background:linear-gradient(150deg,#fff,#f7faff 66%,#eaf3fd);padding:clamp(10px,1.25vw,21px);box-shadow:0 6px 36px #193f7912,inset 0 0 0 1px #ccdbee89;isolation:isolate}
+.bm-columns{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.96fr) minmax(0,1.12fr) minmax(0,.75fr);gap:clamp(10px,1.1vw,20px);align-items:stretch}
+.bm-panel{position:relative;min-width:0;display:flex;flex-direction:column;isolation:isolate}
+.bm-panel-title{height:var(--bm-head);margin-bottom:10px;display:flex;justify-content:center;align-items:center;gap:4px;position:relative;width:100%;background:linear-gradient(145deg,#f6f9fe,#e6effa);color:#315c92;border-radius:12px;box-shadow:inset 0 0 0 1px #d4e1f2;text-align:center;line-height:1.3;padding:6px 8px;font-size:clamp(12px,1.14vw,18px);font-weight:630;transition:background .35s,box-shadow .3s,color .3s}
+.bm-panel-title span{max-width:calc(100% - 14px);text-wrap:balance}
+.bm-panel-title svg{width:12px;height:16px;flex:none;position:absolute;right:4px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.54}
+.bm-panel-title[aria-pressed=true]{background:linear-gradient(120deg,#dceaff,#edf5ff);color:#125bc2;box-shadow:inset 0 0 0 1.2px #7da9e5,0 5px 13px #5d8ec219}
+.bm-panel-title:hover{filter:brightness(.98)}
+.bm-arch-rows,.bm-rows{display:grid;grid-template-rows:var(--bm-rows);position:relative;align-content:start;min-height:0}
+.bm-arch-rows{grid-template-columns:20px minmax(0,1fr);gap:0 2px}
+.bm-group{grid-column:1;display:flex;align-items:center;justify-content:center;position:relative;font-size:11px;font-weight:550;color:#5a7498}
+.bm-group:after{content:'';position:absolute;inset:8% 0 8% auto;width:5px;border:solid #b4cae5;border-width:1px 0 1px 1px;border-radius:3px 0 0 3px}
+.bm-group span{writing-mode:vertical-rl;letter-spacing:.12em}
+.bm-level{grid-column:2;display:flex;align-items:center;gap:2px;position:relative;min-width:0;width:100%;padding:0 3px;border-radius:8px;text-align:left;color:#45658d;transition:background .2s}
+.bm-level>span{flex:0 0 37px;align-self:center;display:flex;flex-direction:column;align-items:center;gap:1px;line-height:1.35}
+.bm-level b{font:650 12px ui-monospace,SFMono-Regular,monospace;color:#335d92}
+.bm-level small{font-size:clamp(9px,.73vw,11.5px)!important;font-weight:450;line-height:1.35;letter-spacing:0!important;white-space:nowrap;color:#627b9a}
+.bm-tree{flex:1;min-width:0;width:calc(100% - 38px);max-height:100%;height:auto;overflow:visible;opacity:.78}
+.bm-level:hover,.bm-level[aria-pressed=true]{background:linear-gradient(90deg,#e2efff,#f1f7ff)}
+.bm-level[aria-pressed=true]{box-shadow:inset 2px 0 #3379db}
+.bm-level[aria-pressed=true] .bm-tree{opacity:1}
+.bm-row{position:relative;display:flex;align-items:center;min-width:0;margin-block:4px;border-radius:9px;z-index:1;transition:box-shadow .3s,background .3s}
+.bm-example-row{cursor:pointer}
+.bm-row-active{background:#dceaff5c;box-shadow:0 0 0 4px #dceaff60}
+.bm-tiles{display:grid;grid-template-columns:repeat(var(--tiles),minmax(0,1fr));align-items:stretch;gap:4px;width:100%;min-width:0;height:100%}
+.bm-tile{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;text-align:center;font-size:clamp(10px,.88vw,14px);font-weight:510;line-height:1.25;padding:2px 3px;background:linear-gradient(150deg,#f5f9ff,#e6eefb);box-shadow:inset 0 0 0 1px #d0dff4;border-radius:7px;color:#2c5280;min-width:0;overflow-wrap:anywhere}
+.bm-path{background:linear-gradient(150deg,#fff4d6,#ffe4a6);box-shadow:inset 0 0 0 1px #edc875;color:#79500d;font-weight:650}
+.bm-row-active .bm-path{background:linear-gradient(155deg,#ffdc82,#ffd16b);box-shadow:inset 0 0 0 1px #ce9518,0 2px 10px #e6b75555}
+.bm-role-row{gap:5px}
+.bm-role-row .bm-tiles{flex:1}
+.bm-role{position:relative;font-size:clamp(10px,.85vw,13px);padding:3px 2px}
+.bm-role svg{display:none;width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6}
+.bm-role small{font-size:clamp(8px,.66vw,10.5px);font-weight:400;letter-spacing:0;color:inherit;opacity:.8;white-space:normal}
+.bm-count{flex:0 0 60px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.12;color:#3264a4;min-width:0;font-size:clamp(9px,.7vw,12px);border-radius:7px;background:#eaf2fe;padding:3px 2px}
+.bm-count strong{font-weight:650;font-size:clamp(17px,1.6vw,25px);letter-spacing:-.02em}
+.bm-count small{font-size:.82em;font-weight:400;letter-spacing:0;color:#5d789a;margin-top:2px}
+.bm-unit-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) 60px;gap:4px}
+.bm-unit{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;border-radius:7px;min-width:0;padding:0;font-size:clamp(9px,.78vw,12px);line-height:1.2;white-space:nowrap;color:#42658f;height:100%;--top:#c4dbf7;--left:#7fabe1;--right:#a9c9f0}
+.bm-unit svg{height:clamp(19px,4.2vh,35px);width:auto;transform:translateY(0);transition:transform .24s;filter:drop-shadow(0 2px 1.5px #224d8124)}
+.bm-unit.bm-path{background:#fff6df;--top:#ffe2a1;--left:#e6ac42;--right:#f4c775;color:#a06a0b}
+.bm-unit[aria-pressed=true]{background:#ffdfa0;box-shadow:inset 0 0 0 1.3px #dca330}
+.bm-unit[aria-pressed=true] svg,.bm-unit:is(button):hover svg{transform:translateY(-3px)}
+.bm-cube-top,.bm-cube-left,.bm-cube-right{stroke:#7295bc;stroke-opacity:.4;stroke-linejoin:round}
+.bm-cube-top{fill:var(--top)}.bm-cube-left{fill:var(--left)}.bm-cube-right{fill:var(--right)}
+.bm-card-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.bm-task{border:1px solid #d5e3f5;background:#ffffffc9;border-radius:8px;padding:6px 5px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;gap:2px;line-height:1.3;text-align:left;position:relative;transition:box-shadow .2s,border-color .2s}
+.bm-task strong{font-size:clamp(10px,.92vw,14px);font-weight:620;color:#25476e;padding-right:4px}
+.bm-task span:not(.bm-task-icon),.bm-task small{color:#6580a1;font-size:clamp(8px,.7vw,11px);letter-spacing:0;font-weight:420}
+.bm-task-icon{display:none;position:absolute;right:6px;top:7px}
+.bm-task-icon svg{width:17px;height:22px}
+.bm-task[aria-pressed=true]{border-color:#d29b23;box-shadow:0 3px 8px #d7a64428;background:linear-gradient(140deg,#fffaf0,#fff)}
+.bm-task:hover{border-color:#d29b23}
+.bm-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+.bm-work{display:flex;flex:1;flex-direction:column;border-radius:12px;background:white;box-shadow:inset 0 0 0 1px #ccddf3,0 7px 22px #183d7320;overflow:hidden;min-height:0;transition:box-shadow .3s}
+.bm-work-head{padding:10px 10px;background:linear-gradient(120deg,#dbe9fd,#f6f9ff);display:flex;flex-direction:column;gap:3px;color:#24456e}
+.bm-work-head>span{font-size:10px;color:#6782a4;font-weight:550}
+.bm-work-head b{font-size:clamp(12px,1.1vw,17px);line-height:1.35;font-weight:650}
+.bm-work-head small{font-size:clamp(9px,.75vw,12px);letter-spacing:0;font-weight:430;color:#657d9e}
+.bm-work-grid{display:grid;flex:1;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(37px,.47fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);padding:8px;gap:5px}
+.bm-feature{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:9px 7px;gap:7px;position:relative;border:1px solid #dce7f6;border-radius:7px;background:#f6f9fe;min-width:0;text-align:left;min-height:0;overflow:hidden;color:#315b91}
+.bm-feature strong{font-weight:610;font-size:clamp(10px,.9vw,14px);line-height:1.25}
+.bm-feature[aria-pressed=true],.bm-feature:hover{background:#e9f2ff;border-color:#6b9ee6}
+.bm-plan{grid-area:1/1/2/3}
+.bm-flow{grid-area:2/1/3/3}
+.bm-template{grid-area:3/1/4/2}
+.bm-check{grid-area:3/2/4/3}
+.bm-standard{grid-area:1/3/2/4}
+.bm-practice{grid-area:2/3/3/4}
+.bm-work-grid:after{content:'协同交付';grid-area:3/3/4/4;display:grid;place-items:center;font-size:10px;color:#5c7ea7;background:#eef4fd;border-radius:7px;writing-mode:vertical-rl;justify-self:stretch;align-self:stretch}
+.bm-standard,.bm-practice{padding:6px 3px;justify-content:center;align-items:center}
+.bm-standard strong,.bm-practice strong{writing-mode:vertical-rl;white-space:nowrap;letter-spacing:.03em;line-height:1.15}
+.bm-gantt{width:100%;flex:1;max-height:66px;min-height:20px;display:flex;flex-direction:column;justify-content:space-evenly;gap:4px;background:repeating-linear-gradient(90deg,transparent 0 19%,#e3ebf7 19% 20%);padding:3px}
+.bm-gantt i{height:5px;background:#b5d0f2;border-radius:3px;width:43%}
+.bm-gantt i:nth-child(2){margin-left:19%;width:49%;background:#75a9ed}
+.bm-gantt i:nth-child(3){margin-left:42%;width:35%}
+.bm-gantt i:nth-child(4){margin-left:62%;width:32%}
+.bm-mini-flow{width:100%;display:flex;align-items:center;justify-content:space-between;gap:2px;align-self:center;color:#5e7c9f;font-size:clamp(8px,.6vw,10px);white-space:nowrap;margin:auto 0}
+.bm-mini-flow span{background:white;border:1px solid #cbdcf3;border-radius:5px;padding:5px 3px}
+.bm-mini-flow i{font-style:normal;color:#91b9ec}
+.bm-doc-shape{margin:auto;align-self:center;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:clamp(8px,.7vw,11px);color:#6382a6}
+.bm-doc-shape svg{width:clamp(18px,2.5vw,36px);height:auto}
+.bm-checks{font-size:clamp(8px,.63vw,11px);display:flex;flex-direction:column;gap:5px;color:#6c88a9;white-space:nowrap}
+.bm-book{display:flex;gap:2px;justify-content:center}
+.bm-book i{height:16px;width:4px;border-radius:1px;background:#9dbbe6}
+.bm-book i:nth-child(2){height:20px;background:#c2d7f5}
+.bm-work-foot{padding:7px 8px 9px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px;border-top:1px solid #e7eef9;color:#6c86a7;font-size:clamp(9px,.7vw,11px);line-height:1.4}
+.bm-work-foot a{color:#175ebc;font-weight:550;white-space:nowrap}
+.bm-root[data-position="7"] .bm-work{box-shadow:inset 0 0 0 1px #699ce0,0 4px 26px #4b92e232}
+.bm-product{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;padding:10px 0;gap:15px;border-radius:12px;background:radial-gradient(ellipse at 50% 65%,#dbeafd 0,transparent 68%);transition:background .35s}
+.bm-car{width:100%;height:auto;max-width:245px;overflow:visible}
+.bm-value-copy{display:flex;flex-direction:column;align-items:center;gap:6px;color:#627b9e;font-size:clamp(10px,.88vw,14px);line-height:1.3;text-align:center}
+.bm-value-copy strong{color:#27558c;font-size:clamp(15px,1.25vw,20px);font-weight:650;margin-bottom:3px}
+.bm-root[data-position="8"] .bm-product{background:radial-gradient(ellipse at 50% 45%,#cde1fc 0,transparent 84%)}
+.bm-root[data-position="8"] .bm-fall rect{animation:bm-transfer 1.2s ease-in-out 2 alternate;transform-box:fill-box;transform-origin:center}
+.bm-root[data-position="8"] .bm-fall rect:nth-child(2n){animation-delay:.17s}
+.bm-root[data-position="8"] .bm-finish{animation:bm-product .8s ease-out}
+@keyframes bm-transfer{0%{translate:0 -7px;opacity:.2}60%,100%{translate:0 15px;opacity:.9}}
+@keyframes bm-product{from{opacity:.4}to{opacity:1}}
+.bm-console{border-top:1px solid #dce6f4;margin-top:15px;padding:12px 4px 8px;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:68px}
+.bm-current{min-width:0;display:flex;flex-direction:column;gap:5px;flex:1}
+.bm-current>span{font-size:clamp(12px,1vw,15px);color:#1a5eae;font-weight:650}
+.bm-root .bm-current p{font-size:clamp(12px,.91vw,14px);line-height:1.55;color:#50647d;margin:0;max-width:100%;text-wrap:pretty}
+.bm-controls{display:flex;align-items:center;gap:6px;flex:none}
+.bm-play,.bm-next,.bm-icon-button{display:flex;justify-content:center;align-items:center;gap:5px;border-radius:24px;min-height:34px;font-size:clamp(11px,.83vw,14px);font-weight:550;white-space:nowrap;padding:8px 11px;color:#335b89;background:white;box-shadow:inset 0 0 0 1px #d8e4f3}
+.bm-play{background:#185dbb;color:white;min-width:94px}
+.bm-play:hover{color:white;background:#0e50af}
+.bm-play svg,.bm-next svg,.bm-icon-button svg{width:14px;height:14px}
+.bm-play svg{fill:currentColor}
+.bm-icon-button{padding:8px}
+.bm-icon-button svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bm-root .bm-source{font-size:clamp(10px,.76vw,12px);color:#7187a3;line-height:1.5;margin:0 4px;padding:0}
+.bm-method{margin-top:14px}
+.bm-method > summary{list-style:none;cursor:pointer;color:#285f9c;font-size:clamp(14px,1.07vw,18px);font-weight:550;line-height:1.5;display:flex;align-items:center;gap:8px;border-radius:12px;background:#eff4fc;padding:16px 22px}
+.bm-method > summary:after{content:'＋';margin-left:auto;font-weight:400}
+.bm-method[open] > summary:after{content:'−'}
+.bm-method .center-flow{margin:22px 0 0}
+.bm-method .unit-guide{margin-top:14px}
+@media(min-width:1050px){
+ .bm-work{height:calc(6 * var(--bm-row) + var(--bm-row-last));flex:none}
+}
+@media(min-width:1500px){
+ .bm-root{--bm-head:54px}
+ .bm-role svg{display:block;position:absolute;top:7px;left:6px;opacity:.55}
+ .bm-task-icon{display:block}
+ .bm-task strong{padding-right:21px}
+}
+@media(min-width:1050px) and (max-height:780px){
+ .bm-root{--bm-head:42px;--bm-row:clamp(36px,5.8vh,45px);--bm-row-last:71px}
+ .bm-lead{padding-block:16px 12px}
+ .bm-root .bm-lead h1{font-size:clamp(25px,2.25vw,35px);margin-bottom:.35em}
+ .bm-root .bm-board{padding:12px}
+ .bm-panel-title{margin-bottom:6px}
+ .bm-console{padding-block:8px 5px;min-height:42px;margin-top:9px}
+ .bm-unit svg{height:24px}
+ .bm-work-head{padding:6px 8px}
+ .bm-work-grid{gap:4px;padding:6px}
+ .bm-feature{padding:5px 4px;gap:3px}
+ .bm-doc-shape svg{max-width:25px;max-height:29px}
+ .bm-standard .bm-book,.bm-practice .bm-book{display:none}
+ .bm-checks{gap:2px}
+ .bm-work-foot{padding-block:6px}
+}
+@media(max-width:1049px){
+ .bm-root{--bm-row:57px;--bm-row-last:93px;--bm-head:46px}
+ .bm-columns{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:18px}
+ .bm-panel-title{font-size:15px}
+ .bm-tile{font-size:12px}
+ .bm-work{min-height:330px}
+ .bm-work-head b{font-size:17px}
+ .bm-feature strong{font-size:13px}
+ .bm-arch-rows,.bm-rows{height:auto}
+ .bm-arch-rows{grid-template-columns:23px minmax(0,1fr)}
+ .bm-level>span{flex-basis:43px}
+ .bm-level b{font-size:13px}
+ .bm-level small{font-size:11px!important}
+ .bm-car{width:72%;max-width:260px}
+ .bm-feature{padding:10px}
+ .bm-mini-flow,.bm-checks{font-size:11px}
+ .bm-task strong{font-size:12px}
+ .bm-task small,.bm-task span:not(.bm-task-icon){font-size:10px}
+ .bm-role small{font-size:10px}
+ .bm-work-head small,.bm-work-foot{font-size:11px}
+ .bm-console{flex-wrap:wrap}
+ .bm-controls{margin-left:auto}
+}
+@media(max-width:590px){
+ #detail .biz-area{width:94vw}
+ .bm-root{--bm-row:52px;--bm-row-last:110px}
+ .bm-columns{grid-template-columns:1fr;gap:14px}
+ .bm-arch-rows{display:flex;gap:3px;min-height:70px}
+ .bm-arch-rows .bm-group,.bm-tree{display:none}
+ .bm-level{justify-content:center;min-width:0;flex:1;padding:10px 1px;border:1px solid #e4edf7}
+ .bm-level>span{flex:initial;gap:8px}
+ .bm-level small{font-size:9px!important;white-space:normal;writing-mode:vertical-rl;line-height:1.3}
+ .bm-lead{padding:23px 5px 14px}
+ .bm-root .bm-lead h1{font-size:27px;text-wrap:balance}
+ .bm-root .bm-lead p{font-size:13px}
+ .bm-board{padding:10px;border-radius:17px}
+ .bm-panel-title{height:42px;margin-bottom:5px}
+ .bm-tile{font-size:10px}
+ .bm-count{font-size:10px;flex-basis:48px}
+ .bm-unit-row{grid-template-columns:repeat(6,minmax(0,1fr)) 48px}
+ .bm-role small{font-size:8.5px}
+ .bm-task strong{font-size:11px}
+ .bm-task small,.bm-task span:not(.bm-task-icon){font-size:9px}
+ .bm-work{min-height:318px}
+ .bm-value .bm-product{flex-direction:row;gap:12px;padding:12px 6px}
+ .bm-car{width:52%}
+ .bm-value-copy{font-size:11px}
+ .bm-console{min-height:0}
+ .bm-controls{width:100%;justify-content:flex-end}
+ .bm-current{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){.bm-root *,.bm-root *:before,.bm-root *:after{animation:none!important;transition:none!important}}
 /* 创作中心使用完整的可交互作业画面。 */
 .ct{--accent:#125ed7;--line:#e2ebf7}
 .ct .center-flow{grid-template-columns:36fr 59fr}
@@ -529,40 +707,84 @@ html:has(#home:not([hidden])){scroll-padding-top:0;scroll-snap-type:y proximity}
 .ct .case-pair:first-child h2{font-size:clamp(24px,2.08vw,35px)}
 
 @container (max-width:575px){.ct-canvas input{font-size:2.75cqw}}
-
-.film-modal{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:clamp(12px,3vw,40px)}
-.film-modal[hidden]{display:none}
-.film-backdrop{position:absolute;inset:0;background:rgba(8,22,48,.76);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.film-panel{position:relative;width:min(94vw,1080px);max-height:92svh;display:flex;flex-direction:column;background:linear-gradient(160deg,#fff,#f2f7ff);border:1px solid #fff;border-radius:clamp(16px,2vw,28px);box-shadow:0 34px 90px -20px #0a1f4d99;overflow:hidden;animation:filmIn .36s cubic-bezier(.2,.72,.15,1) both}
-@keyframes filmIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
-.film-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(12px,1.8vw,20px) clamp(16px,2.4vw,28px);border-bottom:1px solid #e3ecfa}
-.film-id{display:flex;align-items:center;gap:clamp(8px,1.2vw,16px);flex-wrap:wrap}
-.film-id #filmSeq{font-size:13px;font-weight:600;color:#6b8bc4;letter-spacing:.06em}
-.film-id #filmTitle{font-size:clamp(17px,1.4vw,22px);font-weight:600;color:#17325f;letter-spacing:-.02em}
-.film-tag{font-size:12px;font-weight:600;color:#165edf;background:#e6f0ff;border:1px solid #cfe0ff;padding:.28em .75em;border-radius:99px}
-#filmClose{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #d8e4f8;background:#fff;color:#3b5684;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
-#filmClose:hover{background:#165edf;color:#fff;border-color:#165edf}
-.film-stage{position:relative;overflow:hidden;background:#081428;width:100%;height:min(56svh,560px);min-height:180px;flex:none}
-.film-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;background:#081428}
-.film-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:clamp(12px,1.8vw,22px) clamp(16px,2.4vw,28px);flex-wrap:wrap}
-.film-text b{display:block;font-size:clamp(14px,1.1vw,16px);color:#17325f;font-weight:590}
-.film-text p{margin:.35em 0;font-size:clamp(13px,.96vw,15px);color:#335587;line-height:1.55}
-.film-text small{font-size:11px;color:#7f97bd;letter-spacing:.02em}
-.film-switch{display:flex;gap:8px;flex:none}
-.film-switch button{font-size:13px;font-weight:600;color:#1b4a9c;background:#eaf2ff;border:1px solid #d3e4ff;border-radius:99px;padding:.55em 1em;cursor:pointer;transition:background .2s,color .2s}
-.film-switch button:hover{background:#165edf;color:#fff;border-color:#165edf}
-body.film-open{overflow:hidden}
-.hover-film{position:absolute;inset:0 0 33%;border-radius:inherit;overflow:hidden;background:#0a1a38;opacity:0;pointer-events:none;transition:opacity .3s ease;z-index:1}
-.challenge.hovering .hover-film{opacity:1}
-.challenge.hovering .figure{visibility:hidden}
-.hover-film video{width:100%;height:100%;object-fit:cover;display:block}
-.hover-tip{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);white-space:nowrap;font-size:clamp(11px,.9vw,14px);font-weight:600;color:#fff;background:#0b1a38c4;border:1px solid #ffffff59;border-radius:99px;padding:.35em .9em;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.challenge:after{z-index:2}
-@media(max-width:760px){.hover-film{inset:0}}
-
-@media(max-width:760px){.film-panel{width:96vw;max-height:94svh}.film-foot{flex-direction:column;align-items:stretch}.film-switch{justify-content:space-between}}
-.challenge:after{content:"▶"}
-.challenge[aria-expanded=true]:after{content:"×"}
+/* 首屏场景短片 */
+.opening{
+  gap:clamp(24px,5svh,66px);
+  background:radial-gradient(ellipse 67% 66% at 51% 15%,#fff 13%,#f8faff 61%,transparent),linear-gradient(165deg,#eef2f7,#e7f0fc 78%,#eef4fc);
+}
+.opening:before{content:"";position:absolute;inset:48% -34% auto;height:84%;z-index:-1;border-radius:50%;background:linear-gradient(175deg,#cbdff98c,transparent 60%);box-shadow:0 -25px 88px #85acea26,inset 0 12px 36px #ffffff94}
+.opening-title{text-align:center;width:94%;text-wrap:balance}
+#headline{font-size:var(--ov-hero);font-weight:620;line-height:1.26;letter-spacing:-.028em;padding-left:.45em}
+.opening-title p{margin-top:.95em;font-size:clamp(15px,1.22vw,20px);line-height:1.65;letter-spacing:.012em;color:var(--muted)}
+.premiere{width:min(89%,1630px,max(1190px,167svh));display:grid;grid-template-columns:minmax(0,1.94fr) minmax(340px,1fr);gap:clamp(30px,3.8vw,76px);align-items:center}
+.reel{position:relative;isolation:isolate;overflow:hidden;background:#162333;border-radius:clamp(19px,1.65vw,32px);aspect-ratio:1152/568;width:100%;box-shadow:0 22px 50px -14px #29497445,0 4px 12px #14325c12,0 0 0 5px #ffffffad}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer}
+.reel:fullscreen{border-radius:0;aspect-ratio:auto;background:black;box-shadow:none}
+.reel:-webkit-full-screen{border-radius:0;background:black;width:100%;height:100%}
+.reel-bar{position:absolute;isolation:isolate;inset:auto 0 0;display:flex;align-items:center;gap:clamp(9px,1vw,19px);color:white;padding:0 2.8% 2.2%;user-select:none}
+.reel-bar:before{content:"";position:absolute;inset:-97% 0 0;background:linear-gradient(transparent,#03112273 64%,#031122b0);pointer-events:none;z-index:-1}
+.reel-bar button{color:white;display:grid;place-items:center;width:32px;height:36px;flex:none;border-radius:50%;transition:opacity .18s,transform .18s}
+.reel-bar button:hover{transform:scale(1.09)}
+.reel-bar svg{height:19px;width:19px}
+.reel-bar .reel-toggle{width:clamp(35px,2.7vw,46px);aspect-ratio:1;height:auto;box-shadow:inset 0 0 0 1px #ffffff69;background:#f5faff30;backdrop-filter:blur(12px)}
+.reel-toggle svg{width:48%;height:48%}
+.reel.playing .reel-toggle svg:first-child,.reel:not(.playing) .reel-toggle svg+svg{display:none}
+.reel-time{font:500 clamp(11px,.85vw,14px) Arial,sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums;text-shadow:0 1px 4px #1235}
+#reelSeek{--fill:0%;appearance:none;-webkit-appearance:none;min-width:0;flex:1;cursor:pointer;margin:0;height:30px;background:linear-gradient(to right,white var(--fill),#ffffff61 var(--fill)) center/100% 3px no-repeat}
+#reelSeek::-webkit-slider-thumb{appearance:none;width:9px;height:9px;background:white;border-radius:50%;box-shadow:0 1px 3px #1234}
+#reelSeek::-moz-range-thumb{width:9px;height:9px;background:white;border:0;border-radius:50%}
+.takes{display:grid;grid-template-rows:repeat(3,1fr);align-self:stretch}
+.take{position:relative;display:flex;align-items:center;--gutter:clamp(16px,1.5vw,27px);--pad:clamp(11px,1.05vw,19px);--label:clamp(12px,.9vw,15px);--question:clamp(18px,1.42vw,25px);--detail:clamp(13px,.99vw,17px)}
+.take button{width:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:var(--pad) var(--gutter);color:#253752;height:100%;border-radius:clamp(15px,1.25vw,24px);transition:background .35s,box-shadow .35s,color .25s}
+.take button[aria-pressed=true]{background:linear-gradient(115deg,#fffffff7,#ffffff96);box-shadow:0 10px 32px -12px #496c9e2b,inset 0 0 0 1px #ffffffdb;color:#0e203b}
+.take-label,.take a{font-size:var(--label);line-height:1.45;display:flex;align-items:center;gap:.68em;color:#5b708e;font-weight:540}
+.take-label{letter-spacing:.06em}
+.take-label b{font:550 1em/1.45 ui-monospace,monospace;letter-spacing:.02em}
+.take a{position:absolute;right:var(--gutter);top:50%;transform:translateY(calc(-50% - .98 * var(--question) - 1.65 * var(--detail)));gap:.3em;font-size:var(--label);font-weight:400}
+.take a .ico{width:1.04em;height:1.04em;transform:rotate(-45deg)}
+.take a:hover,.take button:hover strong,.take button[aria-pressed=true] .take-label,.take button[aria-pressed=true]+a{color:var(--blue)}
+.take strong{font-size:var(--question);line-height:1.4;font-weight:610;letter-spacing:-.02em;margin:.31em 0 .25em}
+.take-detail{font-size:var(--detail);line-height:1.65;color:#52647c;text-wrap:pretty}
+.take button[aria-pressed=true] i,.take button[aria-pressed=true] i:before,.take button[aria-pressed=true] i:after{display:block;width:2px;height:1em;border-radius:1px;background:currentColor;animation:takePulse .82s ease-in-out infinite alternate}
+.take i{position:relative;margin-left:.42em}
+.take i:before,.take i:after{content:"";position:absolute;left:-4px;animation-delay:-.56s!important}
+.take i:after{left:4px;animation-delay:-.26s!important}
+.reel:not(.playing)+.takes .take i{display:none}
+@keyframes takePulse{from{transform:scaleY(.42)}to{transform:scaleY(1)}}
+@media(min-width:961px) and (max-aspect-ratio:3/2){.opening{gap:5.7svh}}
+@media(min-width:961px) and (max-height:760px){
+ .opening{gap:3.65svh;padding-bottom:2svh}
+ .premiere{width:min(91%,1300px);gap:3vw}
+ .take{--pad:10px;--question:clamp(17px,1.38vw,21px);--detail:13px}
+}
+@media(max-width:960px){
+ .opening{gap:clamp(18px,3svh,35px);padding:calc(var(--nav) + 21px) 0 23px}
+ .premiere{width:min(91%,700px);display:flex;flex-direction:column;gap:20px}
+ .takes{grid-template-rows:auto;grid-template-columns:repeat(3,1fr);gap:4px}
+ .take{display:contents}
+ .take button{display:contents}
+ .take-label{grid-row:1;border-radius:30px;justify-content:center;min-height:42px;font-size:14px;gap:.45em;letter-spacing:0}
+ .take button:focus-visible .take-label{outline:2px solid var(--blue)}
+ .take button[aria-pressed=true] .take-label{background:white;box-shadow:var(--glass)}
+ .take button[aria-pressed=false] :is(strong,.take-detail),.take button[aria-pressed=false]+a{display:none}
+ .take strong,.take-detail,.take a{grid-column:1/-1;text-align:center;justify-self:center}
+ .take strong{grid-row:2;font-size:clamp(18px,3vw,22px);margin:1em 0 .2em}
+ .take-detail{grid-row:3;max-width:28em;font-size:14px;text-wrap:balance}
+ .take a{grid-row:4;position:static;transform:none;font-size:13px;margin-top:5px;padding:5px;color:var(--blue)}
+}
+@media(max-width:600px){
+ #headline{font-size:clamp(29px,7.7vw,39px);line-height:1.22;padding:0}
+ #headline span{display:block;padding-left:.65em}
+ .opening-title p{font-size:14px;margin-top:.75em}
+ .premiere{width:92%}
+ .reel{border-radius:16px;box-shadow:0 12px 25px -9px #29497445,0 0 0 3px #ffffffad}
+ .reel-bar{gap:7px}
+ .reel-bar button{width:26px}
+ .reel-bar .reel-toggle{width:32px}
+ .take-label{font-size:13px}
+ .take-label i{display:none!important}
+ .take-detail{max-width:96%}
+}
 /* 架构区。两个视图共用外沿和字号，模块归属由浅色与间距区分。 */
 #pathway{min-height:0;padding-bottom:clamp(38px,6svh,92px)}
 #architecture{background:linear-gradient(180deg,#eaf0f8,#f6f9ff 34%,#edf3fb);padding-bottom:3svh}
@@ -711,15 +933,15 @@ html:has(#hq-dialog[open]){overflow:hidden}
 .hq-readout{min-height:84px;gap:3.6em}
 .hq-readout span{color:#57708b;font-size:var(--ov-label);line-height:1.6}
 .hq-current-value{min-width:11em}
-.hq-current-value strong{font-size:clamp(27px,min(2.58vw,4.9svh),44px);font-weight:570;line-height:1.24;letter-spacing:-.025em;color:#bb2744}
+.hq-current-value strong{font-size:clamp(27px,min(2.58vw,4.9svh),44px);font-weight:570;line-height:1.24;letter-spacing:-.025em;color:var(--uv-color)}
 .hq-target b{display:block;font-size:clamp(16px,1.22vw,21px);font-weight:550;margin-top:.42em;line-height:1.4}
 .hq-legend{margin-left:auto;gap:1.6em}
-.hq-legend span:before{display:inline-block;content:"";width:.65em;height:.65em;background:#d92c44;margin-right:.54em;border-radius:100%}
+.hq-legend span:before{display:inline-block;content:"";width:.65em;height:.65em;background:var(--uv-color);margin-right:.54em;border-radius:100%}
 .hq-legend span+span:before{border-radius:1px;background:#2268d8;transform:rotate(45deg)}
 #hq-plot{position:relative;margin:1.6svh 0;width:100%}
 #hq-chart{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y;cursor:crosshair}
 #hq-chart text{font-family:inherit;user-select:none;pointer-events:none}
-#hq-months{position:absolute;width:91%;height:14px;bottom:0;left:6.5%;cursor:ew-resize;accent-color:#bb2744;margin:0}
+#hq-months{position:absolute;width:91%;height:14px;bottom:0;left:6.5%;cursor:ew-resize;accent-color:var(--uv-color);margin:0}
 .hq-timeline{border-top:1px solid #e8edf6;padding-top:1.3vw;min-height:54px}
 .hq-timeline button{font-size:var(--ov-action);color:#334e71;padding:.7em 1em;border-radius:30px;white-space:nowrap}
 .hq-timeline button:hover,.hq-timeline [aria-pressed=true]{color:#165ac6;background:#eef4ff}
@@ -794,6 +1016,54 @@ html:has(#hq-dialog[open]){overflow:hidden}
  .hq-dialog-tabs{gap:2px}
  .hq-case :is(th,td){padding-inline:.15em}
 }
+
+.hq-teams{display:flex;align-items:center;flex:none;gap:3px;border-radius:30px;padding:4px;background:#e6edf7;color:#4e6482}
+.hq-teams button{border-radius:22px;font-size:var(--ov-label);padding:.7em 1.5em;font-weight:540}
+.hq-teams [aria-pressed=true]{background:white;box-shadow:0 2px 8px #2949761a;color:#183456}
+.hq-teams button:before{content:"";display:inline-block;vertical-align:.09em;height:.54em;width:.54em;border-radius:50%;background:#c42542;margin-right:.6em}
+.hq-teams button+button:before{background:#d89213}
+#adoption .hq-readout{font-variant-numeric:tabular-nums;gap:clamp(20px,3.4vw,56px)}
+#adoption .hq-legend{gap:1.3em}
+#hq-uv[data-blank]{font-size:1.2em;line-height:1.9;color:#61758e}
+#hq-trend-table .hq-gap{color:#637795;font-weight:400}
+#hq-source{max-width:75%}
+#hq-source b{font-weight:540;color:#354e70}
+@media(max-width:820px){
+ #adoption .hq-top{align-items:center;gap:13px}
+ #adoption .hq-readout{flex-wrap:wrap;gap:4px 18px}
+ #adoption .hq-legend{width:100%;margin:8px 0 0}
+ .hq-teams button{font-size:13px;padding:.62em 1.1em}
+ #adoption .hq-current-value{min-width:0}
+ #hq-shortcuts{flex-wrap:wrap;gap:2px}
+ #hq-shortcuts button{padding:.6em .8em}
+}
+@media(max-width:560px){
+ #adoption .hq-top{flex-direction:column;align-items:flex-start}
+ #adoption .hq-readout{gap:4px}
+ #adoption .hq-target b{font-size:13px}
+ #adoption .hq-foot{flex-direction:column;gap:8px}
+ #hq-source{max-width:none}
+ #hq-shortcuts{justify-content:space-evenly}
+ #hq-shortcuts button{padding:.6em .46em}
+ #hq-trend-table table{font-size:12px}
+ #hq-trend-table :is(th,td){padding:.9em .2em}
+}
+
+#hq-plan-label.hq-reference:before{width:1.25em;height:0;border-top:2px dashed #185fc9;transform:translateY(-.25em);background:none}
+@media(min-width:821px) and (max-height:800px){
+ #adoption .hq-top{margin-bottom:14px}
+ #adoption .hq-wrap{width:min(var(--wide),148svh)}
+ #adoption .hq-growth{padding-block:15px 10px;margin-bottom:14px}
+ #adoption .hq-readout{min-height:65px}
+ #hq-plot{margin:6px 0 9px}
+ #adoption .hq-timeline{padding-top:9px;min-height:45px}
+}
+@media(min-width:651px) and (max-width:980px){
+ #adoption .hq-timeline button{padding:.6em .5em}
+}
+@media(max-width:560px){
+ #hq-shortcuts button{padding:.6em .25em;font-size:11px}
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -814,61 +1084,53 @@ html:has(#hq-dialog[open]){overflow:hidden}
 </div></header>
 <main id="home">
 <section class="act opening" aria-labelledby="headline">
-<svg class="definitions" aria-hidden="true" width="0" height="0"><defs>
- <linearGradient id="frost" x1="0" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".5" stop-color="#eaf4ff"/><stop offset="1" stop-color="#b5d0fa"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="#a3bfe6"/><stop offset=".47" stop-color="#fff"/><stop offset=".55" stop-color="#8aaee4"/><stop offset="1" stop-color="#759cdb"/></linearGradient>
- <linearGradient id="cobalt" x1="0" y1="0" x2=".85" y2=".85"><stop stop-color="#88cbff"/><stop offset=".54" stop-color="#3981ff"/><stop offset="1" stop-color="#1248d1"/></linearGradient>
- <linearGradient id="pane" x2=".95" y2=".25"><stop stop-color="#b4dbff" stop-opacity=".92"/><stop offset=".54" stop-color="#f8fcff" stop-opacity=".9"/><stop offset="1" stop-color="#659ef8" stop-opacity=".68"/></linearGradient>
- <radialGradient id="below"><stop stop-color="#2a5698" stop-opacity=".35"/><stop offset="1" stop-color="#3266a2" stop-opacity="0"/></radialGradient>
- <g id="glassLayer"><path d="M-104 0v7q0 3 6 6l88 37q10 4 20 0l88-37q6-3 6-6V0" fill="url(#edge)"/><path d="M-98-5Q-110 0-98 5L-10 42Q0 46 10 42L98 5Q110 0 98-5L10-42Q0-46-10-42Z" fill="url(#frost)" stroke="#fff" stroke-width="1.7"/></g>
- <g id="node3d"><ellipse rx="12" ry="6" cy="2" fill="#244eb8"/><ellipse rx="12" ry="6" cy="-2" fill="url(#cobalt)" stroke="#deefff"/></g>
- <g id="paper3d"><path d="M-79 0L17-36 79-3 -17 35Z" fill="url(#edge)" transform="translate(0 4)"/><path d="M-79 0L17-36 79-3 -17 35Z" fill="url(#frost)" stroke="white" stroke-width="1.5"/><path d="M-53 1L15-25M-42 7L26-19M-31 13L10-3" stroke="#9ebde9" stroke-width="3"/></g>
-</defs></svg>
-<header class="opening-title">
- <div class="overline">设计师工作台</div>
- <h1 id="headline">让复杂的研发，<span>有序发生。</span></h1>
- <p>流程写得很清楚，为什么做起来还是这么难？</p>
-</header>
-<div class="arc">
-<button class="challenge" aria-expanded="false" aria-controls="voice1">
-<svg class="figure" viewBox="0 0 360 212" aria-hidden="true">
- <ellipse cx="178" cy="169" rx="130" ry="34" fill="url(#below)"/>
- <g transform="translate(175 124)"><g class="lower"><use href="#glassLayer"/><path d="M-60-8L-4 15 52-9" stroke="#90add8" stroke-width="4" stroke-dasharray="6 4" fill="none"/><use href="#node3d" x="-60" y="-8"/><use href="#node3d" x="-4" y="15"/><use href="#node3d" x="52" y="-9"/></g></g>
- <path d="M116 69V106M178 94V127M238 67V99" stroke="#6096ea" stroke-dasharray="3 5" fill="none" stroke-width="1.5"/>
- <g transform="translate(186 65)"><g class="upper"><use href="#glassLayer"/><path d="M-98-5Q-110 0-98 5L-10 42Q0 46 10 42L98 5Q110 0 98-5L10-42Q0-46-10-42Z" fill="url(#cobalt)"/>
- <path d="M-57 0L-14-17 17-4 12 9 42 19 69 6" stroke="white" fill="none" stroke-width="3"/><g fill="white"><ellipse cx="-57" rx="10" ry="5"/><ellipse cx="-14" cy="-17" rx="9" ry="5"/><ellipse cx="12" cy="9" rx="9" ry="5"/><ellipse cx="69" cy="6" rx="9" ry="5"/></g></g></g>
-</svg>
-<span class="copy"><strong>流程皮</strong><span>管理要求与实际作业脱节。</span></span>
-<span id="voice1" class="voice" hidden>“流程里要求校审，可等到交付时，才发现漏了一步。”</span>
-</button>
-<button class="challenge" aria-expanded="false" aria-controls="voice2">
-<svg class="figure" viewBox="0 0 360 212" aria-hidden="true">
- <ellipse cx="180" cy="171" rx="139" ry="32" fill="url(#below)"/>
- <use href="#glassLayer" transform="translate(180 142) scale(1.29 .94)"/>
- <path d="M93 145H270" stroke="#4a86e4" stroke-width="2" stroke-dasharray="4 5"/><use href="#node3d" x="93" y="145"/><use href="#node3d" x="270" y="145"/>
- <g transform="translate(185 98) skewY(-25)">
- <rect x="-34" y="-54" width="80" height="116" rx="5" fill="#6f9bdb" opacity=".63"/>
- <rect x="-40" y="-58" width="80" height="116" rx="5" fill="url(#pane)" stroke="white" stroke-width="2"/>
- <path d="M-40-29H40M-40 0H40M-40 29H40M0-58V-29M-20-29V0M20-29V0M0 0V29M-20 29V58M20 29V58" stroke="white" stroke-width="1.3"/></g>
- <path d="M38 100Q57 107 83 96" stroke="#4982d9" stroke-dasharray="4 5" fill="none" stroke-width="2"/>
- <g class="plane"><path d="M66 80L140 68 105 112 99 94Z" fill="url(#cobalt)"/><path d="M99 94L140 68 91 89 92 110Z" fill="#224fbf"/><path d="M66 80L140 68 91 89Z" fill="#8fcaff"/><path d="M91 89L140 68 99 94" stroke="white" fill="none"/></g>
-</svg>
-<span class="copy"><strong>部门墙</strong><span>专业之间协同依赖人工传递。</span></span>
-<span id="voice2" class="voice" hidden>“设计方案已经改了，试验那边拿到的是哪一版？”</span>
-</button>
-<button class="challenge" aria-expanded="false" aria-controls="voice3">
-<svg class="figure" viewBox="0 0 360 212" aria-hidden="true">
- <ellipse cx="180" cy="173" rx="135" ry="30" fill="url(#below)"/>
- <g transform="translate(178 144) scale(1.25)"><use href="#paper3d"/><use href="#paper3d" x="-2" y="-6"/><use href="#paper3d" x="1" y="-12"/><use href="#paper3d" x="-3" y="-18"/>
- <g class="buried"><path d="M-79-24L17-60 79-27 -17 11Z" fill="url(#cobalt)"/><path d="M-53-23L15-49M-42-17L26-43M-31-11L10-27" stroke="white" stroke-width="3"/></g>
- <g class="pile"><use href="#paper3d" y="-31"/><use href="#paper3d" x="-3" y="-37"/><use href="#paper3d" y="-43"/><use href="#paper3d" x="4" y="-49"/><use href="#paper3d" y="-55"/></g></g>
- <g class="searchglass"><path d="M245 93L277 126" stroke="#1844ba" stroke-width="13" stroke-linecap="round"/><path d="M245 90L277 122" stroke="#498afa" stroke-width="7" stroke-linecap="round"/><circle cx="227" cy="73" r="30" fill="#c2ecff" fill-opacity=".68" stroke="url(#cobalt)" stroke-width="9"/><path d="M205 73A22 22 0 0 1 227 51" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/></g>
-</svg>
-<span class="copy"><strong>文档山</strong><span>研发成果沉在文件里，数据难以复用。</span></span>
-<span id="voice3" class="voice" hidden>“找到了上个项目的报告，可这个参数当初是怎么算出来的？”</span>
-</button>
-</div>
-<a class="advance" href="#concept">产品理念 <span>↓</span></a>
+  <header class="opening-title">
+    <h1 id="headline">让复杂的研发，<span>有序发生。</span></h1>
+    <p>车轮从 18 英寸改到 19 英寸，<wbr>要改几份文件，通知多少人？</p>
+  </header>
+  <div class="premiere">
+    <div class="reel" id="reel" role="group" aria-label="研发现场短片">
+      <video preload="auto" muted playsinline aria-label="流程皮 · 看板全绿，怎么还漏了校审？" poster="assets/media/film_0_poster.jpg" src="assets/media/film_1_src.mp4"></video><video hidden preload="none" muted playsinline aria-label="部门墙 · 图纸改了，试验怎么还用旧版？" poster="assets/media/film_2_poster.jpg" src="assets/media/film_3_src.mp4"></video><video hidden preload="none" muted playsinline aria-label="文档山 · 人调走了，这个数还敢用吗？" poster="assets/media/film_4_poster.jpg" src="assets/media/film_5_src.mp4"></video>
+      <div class="reel-bar">
+        <button type="button" class="reel-toggle" aria-label="播放" id="reelToggle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#play"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+        </button>
+        <span class="reel-time" id="reelClock">00:00</span>
+        <input type="range" aria-label="短片进度" min="0" max="1000" value="0" id="reelSeek">
+        <span class="reel-time" id="reelLength"></span>
+        <button type="button" aria-label="下一段" id="reelNext">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 5q0-2 2-1l10 7q1 1 0 2L7 20q-2 1-2-1Z"/><rect x="18" y="4" width="2" height="16" rx="1"/></svg>
+        </button>
+        <button type="button" aria-label="全屏播放" id="reelExpand">
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="takes" role="group" aria-label="选择研发场景"><article class="take">
+          <button type="button" aria-controls="reel" aria-pressed="true">
+            <span class="take-label"><b>01</b>流程皮<i aria-hidden="true"></i></span>
+            <strong>看板全绿，怎么还漏了校审？</strong>
+            <span class="take-detail">流程里规定了校审，上传图纸就能把任务标成完成。等到试制要用图，才发现没人签字。</span>
+          </button>
+          <a href="#business" aria-label="查看业务中心如何解决">业务中心<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article><article class="take">
+          <button type="button" aria-controls="reel" aria-pressed="false">
+            <span class="take-label"><b>02</b>部门墙<i aria-hidden="true"></i></span>
+            <strong>图纸改了，试验怎么还用旧版？</strong>
+            <span class="take-detail">新图发到了群里，试验大纲里还是 18 英寸。等 19 英寸的样件送到，才发现夹具不匹配。</span>
+          </button>
+          <a href="#project" aria-label="查看项目中心如何解决">项目中心<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article><article class="take">
+          <button type="button" aria-controls="reel" aria-pressed="false">
+            <span class="take-label"><b>03</b>文档山<i aria-hidden="true"></i></span>
+            <strong>人调走了，这个数还敢用吗？</strong>
+            <span class="take-detail">旧报告里有试验载荷，却没写按什么工况算的。原设计师一调岗，接手的人只好从头算。</span>
+          </button>
+          <a href="#creation" aria-label="查看创作中心如何解决">创作中心<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article></div>
+  </div>
+  <a class="advance" href="#concept">产品理念 <span aria-hidden="true">↓</span></a>
 </section>
 
 <section id="concept" class="act vision" aria-labelledby="vision-title">
@@ -982,30 +1244,31 @@ html:has(#hq-dialog[open]){overflow:hidden}
 <section id="adoption" class="act hq-case" aria-labelledby="hq-usage-title">
  <div class="hq-wrap">
   <header class="hq-top">
-   <div><div class="hq-chapter">红旗应用成效 <b>02 / 02</b></div>
-   <h2 id="hq-usage-title">日登录人数峰值，从 2,834 人<span>到 9,317 人。</span></h2></div>
-   <div class="hq-date">2023.09 — 2024.12</div>
+   <div><div class="hq-chapter">上线使用情况 <b>02 / 02</b></div>
+    <h2 id="hq-usage-title">每天有多少人登录工作台？</h2></div>
+   <div class="hq-teams" role="group" aria-label="切换研发团队">
+    <button type="button" data-team="0" aria-pressed="true">红旗研发</button>
+    <button type="button" data-team="1" aria-pressed="false">中汽新能</button>
+   </div>
   </header>
   <div class="hq-growth">
    <div class="hq-readout">
-    <div class="hq-current-value"><span id="hq-month"></span><div><strong id="hq-uv"></strong> 人</div></div>
+    <div class="hq-current-value"><span id="hq-month"></span><div><strong id="hq-uv"></strong><span id="hq-unit"> 人</span></div></div>
     <div class="hq-target"><span id="hq-target-date"></span><b id="hq-target-value"></b></div>
-    <div class="hq-legend"><span>实际峰值</span><span>计划节点</span></div>
+    <div class="hq-legend"><span id="hq-actual-label"></span><span id="hq-plan-label"></span></div>
    </div>
    <div id="hq-plot">
     <svg id="hq-chart" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
-    <input id="hq-months" type="range" min="0" max="15" value="15" step="1" aria-label="选择月份查看日登录人数峰值">
+    <input id="hq-months" type="range" min="0" step="1" aria-label="选择月份查看日登录人数峰值">
    </div>
    <div class="hq-timeline">
     <button id="hq-run" type="button">重播增长曲线</button>
-    <div role="group" aria-label="定位计划节点">
-     <button data-goal="3">2023.12</button><button data-goal="9">2024.06</button><button data-goal="15">2024.12</button>
-    </div>
+    <div id="hq-shortcuts" role="group" aria-label="查看关键月份"></div>
     <button type="button" id="hq-table-button" aria-controls="hq-trend-table" aria-expanded="false">逐月数据</button>
    </div>
    <div id="hq-trend-table" hidden></div>
   </div>
-  <div class="hq-foot"><p>《上线使用情况》　按月展示日登录访客数（UV）峰值，计划值仅列原图标注的三个节点。</p><a href="#architecture">查看产品架构 ↓</a></div>
+  <div class="hq-foot"><p id="hq-source"></p><a href="#architecture">查看产品架构 ↓</a></div>
  </div>
 </section>
 
@@ -1292,13 +1555,13 @@ portal:{
  ['本次对象','车轮总成','后刮水器装配总成'],['上游输入','整车任务书 · 车轮要求','整车任务书 · 刮水要求'],['可查资料','车轮历史交付物','后刮水器历史交付物'],['接下来','核对尺寸与载荷','核对开发范围']]]],
  demo:'从工作日历打开设计任务书',link:[0,'看工作日历实录'],result:'从待办进入作业，项目、零件和交付要求跟着任务走。'},
 business:{
- title:'把专家的经验，写进下一次作业',line:'业务中心把研发流程拆成业务单元，明确工作对象、角色、输入和交付要求。专业团队把判断方法配置成规则，让不同项目沿用同一套做法。',
+ title:'换一个项目，还要从头教一遍吗？',line:'业务中心把研发流程拆成可复用的业务单元。以编制车轮设计任务书为例，专业团队先定义谁来做、依据什么、交给谁。项目启动后，再落实到具体车轮、责任人和交付日期。',
  cards:[
  ['专家的判断，怎样变成规则？','以电磁方案设计为例。专家明确要判断哪个对象、读取哪些参数、满足什么条件。规则审核通过后，进入模型中心规则库，并与交付物关联。','电磁方案设计',['配置规则','审核通过','任务执行'],[
  ['对象','电磁方案','电磁方案','本项目的电磁方案'],['判断依据','专业经验与设计要求','已审核的参数和条件','本次设计参数'],['规则位置','业务单元配置','模型中心规则库','方案交付环节'],['处理结果','提交审核','关联方案交付物','依据规则检查方案']]],
  ['换一个项目，哪些做法能沿用？','共性规则可以被不同业务单元引用。项目团队沿用专业判断方法，同时根据本次设计对象和分工安排具体工作。','零件设计任务书',['通用定义','本次项目'],[
  ['对象','零件类别','项目实际零件'],['执行人','零部件工程师','本项目指定的设计师'],['沿用内容','模板、规则与操作指导','适用的模板、规则与操作指导'],['形成结果','可复用的业务单元','有负责人和期限的任务']]]],
- demo:'电磁方案设计 · 规则配置与审核',link:[8,'看业务单元如何进入项目'],result:'企业把经过验证的做法留在业务单元里，下一个项目可以直接引用。'},
+ demo:'电磁方案设计 · 规则配置与审核',link:[8,'看业务单元如何进入项目'],result:'业务中心保存每类工作的标准做法，项目中心安排这一次由谁、在什么时间完成。项目中验证有效的改进，可以再写回业务单元。'},
 creation:{
  title:'自己动手，让研发业务结构化',line:'把已有任务书做成组件化模板，在交付中积累数据。',
  result:'业务人员把填写要求和数据来源配置进模板。新项目沿用同一套要求，设计师按项目填报。采购、财务接过正式文档，企业留下可复用的结构化数据。'},
@@ -1381,12 +1644,37 @@ const centerFigures=(()=>{
  function draw(id,k,i){
   return `<svg class="cf-art" viewBox="0 0 600 300" aria-hidden="true">${figures[id][k](i)}</svg>`;
  }
+ function unitMap(i){
+  const tile=(x,y,w,k,v,on=false)=>node(x,y,w,k,v,on);
+  const rail=(x,y,b)=>wire(x,y,b,y)+label((x+b)/2,y-1,'›',25,blue);
+  let g='';
+  if(i===0){
+   const levels=[['流程分类','IPD'],['流程组','整车产品诞生'],['流程','全新平台开发'],['子流程','底盘开发'],['业务活动','编制零件任务书'],['业务单元','编制车轮设计任务书'],['任务','本项目车轮任务书']];
+   g=levels.map(([k,v],j)=>{
+    const x=10+j*17,y=5+j*43;
+    return box(x,y,525-j*7,36,j===5?blue:'white',10,'#d8e6f7')+label(x+15,y+18,'L'+(j+1)+'   '+k,16,j===5?'white':gray,520,'start')+label(x+183,y+18,v,18,j===5?'white':ink,580,'start');
+   }).join('');
+  }else if(i===1){
+   g=label(300,20,'从交付物回看，谁依赖谁？',17,gray)+rail(170,105,210)+rail(390,105,430)+
+    tile(88,105,164,'整车与底盘团队','分解质量目标')+tile(300,105,180,'零部件工程师','编制并送审',true)+tile(512,105,164,'试验工程师','接收任务书')+
+    '<path d="M512 145V195Q512 210 497 210H103Q88 210 88 195V145m-7 8 7-8 7 8" fill="none" stroke="#6d94c7" stroke-dasharray="5 4" stroke-width="2"/>'+box(179,188,242,44,'#e1edff')+label(300,210,'核对输入来源与接收要求',17,blue)+label(300,269,'把实际协作关系归入底盘开发流程',18,ink);
+  }else if(i===2){
+   g=wire(200,58,284,124)+wire(400,58,316,124)+wire(200,246,284,180)+wire(400,246,316,180)+
+    tile(126,46,242,'输入 · 从哪里来','底盘专业分解的质量目标')+tile(474,46,242,'角色 · 谁来做','具备车轮设计能力的工程师')+
+    tile(300,152,252,'编制车轮设计任务书','业务单元',true)+tile(126,258,242,'作业 · 按什么做','技术标准、模板、操作指导')+tile(474,258,242,'输出 · 交给谁','校审通过后交给试验专业');
+  }else{
+   g=wire(188,153,354,66)+wire(188,153,354,238)+tile(100,153,190,'车轮任务书编制','模板与校审清单',true)+tile(466,66,252,'项目 A · 18 英寸车轮','工程师甲 · 试制前交付')+tile(466,238,252,'项目 B · 19 英寸车轮','工程师乙 · 按新清单校审')+
+   '<path d="M466 102V201m-6-7 6 7 6-7" fill="none" stroke="#8bb3df" stroke-width="2"/>'+box(349,131,234,42,'#def5ed')+label(466,152,'清单新增质量单位检查',17,green);
+  }
+  return '<svg class="cf-art unit-map" viewBox="0 0 600 308" aria-hidden="true">'+g+'</svg>';
+ }
  function mechanism(p,i){
+  if(p.id==='business')return unitMap(i);
   const a=p.steps[i][3],id=p.id;
   let art;
   if(id==='model'){
    art=disc(116,116)+a.map((v,j)=>wire(197,119,312,40+82*j)+node(450,40+82*j,275,v,'',i===j)).join('');
-  }else if(id==='portal'&&i===0||id==='standard'&&i<2||id==='business'&&i===1){
+  }else if(id==='portal'&&i===0||id==='standard'&&i<2){
    art=branch([p.subject,p.steps[i][0]],a.map(x=>[x,'']),i===1&&id==='standard'?1:-1);
   }else{
    art=a.map((v,j)=>node([107,300,493][j],[53,125,197][j],202,v,'',j===i)).join('')+
@@ -1691,13 +1979,184 @@ function bind(view,media,clip,clean){
 return {markup,bind,mechanism};
 })();
 
+/* 《业务中心方法》第二页的产品诞生案例。图形均用 HTML / SVG 原生绘制。
+ * 31 个活动、867 个业务单元为材料中的案例规模，角色总数未给出。
+ * 三张任务卡只演示名称、业务对象和责任角色，不复述真实人员信息。 */
+const businessMap=(()=>{
+ const data=[
+  {label:'流程分类',nodes:['ITD','IPD','产品工程与服务流程','管理支持流程'],focus:1,
+   copy:'先看企业的价值创造全景。IPD（集成产品开发）与技术开发、工程服务、管理支持等流程共同承接企业战略。'},
+  {label:'流程组',nodes:['技术战略规划','技术开发','平台诞生','整车产品诞生','敏捷开发','软件升级管理'],focus:3,
+   copy:'在 IPD 中定位整车产品诞生，从企业层面的流程组织进入具体的产品开发工作。'},
+  {label:'流程',nodes:['新能源平台开发','智能网联平台开发','软件开发流程','全新平台整车开发','全新及换代整车开发','…'],focus:3,
+   copy:'不同开发类型需要不同的流程组合。这里选择全新平台整车开发，继续往下分解。'},
+  {label:'子流程',nodes:['试验工程师','零部件工程师','BOM 工程师'],sub:['试验、试制、材料','车身、底盘、电气','整车、车身'],focus:1,
+   copy:'将开发工作拆到各专业，结合角色确定责任边界。原材料中的示例包含 31 个业务活动。'},
+  {label:'业务活动',nodes:['产品策划','方案选型','设计任务书','生准数据','生准图纸','OTS 试验大纲','…'],focus:4,
+   copy:'从专业工作归集到具体活动。本例选择生准图纸，看看它还要拆出哪些具有独立交付价值的业务单元。'},
+  {label:'业务单元',nodes:['业务单元','业务单元','业务单元','业务单元','业务单元','业务单元'],focus:2,
+   copy:'同一个活动可以由多个独立业务单元组成。对保险杠、底护板、仪表板等对象分别定义图纸设计工作。原材料示例共 867 个业务单元。'},
+  {label:'任务',nodes:[],focus:0,
+   copy:'业务单元进入项目后实例化，落到本次零件、实际责任人和交付时间。相同的工作定义可以服务不同项目。'}
+ ];
+ const tasks=['保险杠','底护板','仪表板'];
+ const features=[
+  ['plan','流程计划','明确本项任务何时开始、何时交付，以及在项目计划中的位置。'],
+  ['flow','输入输出 · 工作流','定义前序输入、输出交付物与协同接收关系，控制作业流转。'],
+  ['template','作业模板','使用业务单元关联的模板，按要求组织图纸及相关交付内容。'],
+  ['check','设计自查','按业务单元规定的检查要求自查，提交结果供专业校审。'],
+  ['standard','执行标准','把技术标准和工作标准带入任务，供工程师作业和验收时使用。'],
+  ['practice','最佳实践','把已经验证的操作指导和专业经验带入下一次同类作业。']
+ ];
+ const attr=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
+ const taskTitle=i=>tasks[i]+'生准图纸设计';
+ const groups=[[0,2,'流程架构'],[2,2,'解构流程'],[4,3,'业务单元']];
+ const stages=['业务单元始于架构','以产品诞生流程为例，拆解出业务单元','业务单元变成可执行的任务','产品竞争力提升'];
+ const base='#c3d2e7',b='#2872d7';
+ function architectureRow(i){
+  const centers=[18,49,80,111,142,173],focus=[2,2,2,2,2,2,2][i],xs=i===4?[49,80,111]:i===0?[18,49,80,111,142]:centers;
+  const rowsX=xs.length===3?80:xs[focus];
+  const shape=(x,j)=>{
+   const active=x===rowsX;
+   const stroke=active?b:base,fill=active?'#d7e9ff':'#f4f7fb';
+   if(i===1)return '<path d="M'+(x-13)+' 22h19l7 7-7 7h-19l6-7z" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.25"/>';
+   if(i===4)return '<circle cx="'+x+'" cy="29" r="8.5" fill="'+fill+'" stroke="'+stroke+'"/>';
+   if(i===5)return '<g stroke="'+stroke+'" stroke-linejoin="round"><path d="M'+(x-9)+' 25l8-5 10 5-8 5Z" fill="'+(active?'#95bff6':'#edf2f8')+'"/><path d="M'+(x-9)+' 25v11l10 5V30Z" fill="'+fill+'"/><path d="M'+(x+1)+' 30l8-5v11l-8 5Z" fill="'+(active?'#6fa1e4':'#dce4ee')+'"/></g>';
+   if(i===6)return '<g stroke="'+stroke+'" stroke-width="1.6" stroke-linecap="round"><path d="m'+(x-10)+' 22 2 2 4-5m-6 12 2 2 4-5m-6 12 2 2 4-5"/><path d="M'+(x-1)+' 23h11m-11 9h11m-11 9h8"/></g>';
+   return '<rect x="'+(x-13)+'" y="21" width="26" height="16" rx="'+(i===3?8:2)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.2"/>';
+  };
+  const span=i===0?'': '<path d="M80 0V10H'+xs.at(-1)+'M'+xs[0]+' 10H80'+xs.map(x=>'M'+x+' 10V19').join('')+'" stroke="'+base+'" stroke-width="1" fill="none"/><path d="M80 0V19" stroke="'+b+'" stroke-width="1.4" fill="none"/>';
+  return '<svg viewBox="0 0 191 51" class="bm-tree" aria-hidden="true">'+span+xs.map(shape).join('')+'<path d="M'+rowsX+' 43V51" stroke="'+b+'" stroke-width="1.4" opacity=".72"/></svg>';
+ }
+ function smallDoc(){
+  return '<svg viewBox="0 0 32 40" aria-hidden="true"><path d="M5 2h14l8 8v28H5Z" fill="#f0f6ff" stroke="#7cacec"/><path d="M19 2v9h8M10 17h12m-12 6h12m-12 6h8" fill="none" stroke="#6496d7" stroke-linecap="round"/></svg>';
+ }
+ function cube(){
+  return '<svg viewBox="0 0 36 39" aria-hidden="true"><path class="bm-cube-top" d="m3 11 15-9 15 9-15 9Z"/><path class="bm-cube-left" d="M3 11v17l15 9V20Z"/><path class="bm-cube-right" d="m18 20 15-9v17l-15 9Z"/></svg>';
+ }
+ function car(){
+  // 品牌无关的原创车辆矢量示意，与原图一样表示从许多业务单元走向完整产品。
+  const silhouette='M12 81Q15 69 33 65L56 58 77 34Q91 17 122 16H165Q186 16 205 33L228 55 253 65Q269 71 270 87L269 104H249Q243 83 224 83T199 104H81Q75 83 56 83T31 104H12Z';
+  const carBody='<path d="'+silhouette+'" fill="url(#bm-metal)" stroke="#517da9" stroke-width="1.5"/>';
+  const wheels=[56,224].map(x=>'<circle cx="'+x+'" cy="103" r="20" fill="#263e5b"/><circle cx="'+x+'" cy="103" r="12" fill="#c6d5e8" stroke="#7993b0" stroke-width="2"/><path d="M'+x+' 92v22m-11-11h22m-18-8 15 16m-15 0 15-16" stroke="#718ba7" stroke-width="1.4"/>').join('');
+  return '<svg viewBox="0 0 285 279" class="bm-car" role="img" aria-label="从业务单元组成的车辆示意到完整产品"><defs><linearGradient id="bm-metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8f4ff"/><stop offset=".45" stop-color="#9bbbe0"/><stop offset="1" stop-color="#dce8f4"/></linearGradient><pattern id="bm-pixel" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="11" height="9" rx="1.8" fill="#8fb9ed"/><path d="M1 1h9v2H1Z" fill="#c2dcff"/></pattern></defs><g transform="translate(1 0) scale(.94)"><path d="'+silhouette+'" fill="url(#bm-pixel)" stroke="#759ece" stroke-width="1.4"/></g><g class="bm-fall" fill="#5f9deb"><rect x="62" y="119" width="8" height="8" rx="2"/><rect x="98" y="127" width="7" height="7" rx="2"/><rect x="142" y="118" width="9" height="9" rx="2"/><rect x="182" y="126" width="7" height="7" rx="2"/><rect x="220" y="119" width="8" height="8" rx="2"/></g><path d="M142 113v43m-7-8 7 8 7-8" stroke="#91b5e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g class="bm-finish" transform="translate(0 150)"><ellipse cx="142" cy="124" rx="137" ry="9" fill="#dbe9fc"/><ellipse cx="142" cy="122" rx="133" ry="10" fill="none" stroke="#aacbf5" stroke-dasharray="5 4"/>'+wheels+carBody+'<path d="M72 56 88 35Q99 24 122 24h17v32Zm75-32h17q21 0 35 12l20 20h-72Z" fill="#486d95" stroke="#b9d1eb"/><path d="M74 61v30m70-31v38m67-38v22M89 69h13m57 0h13M22 76l19-4m191 0 23 7" stroke="#6489af" stroke-width="1.5" stroke-linecap="round"/><path d="M12 84h17m22-1H17m229-4h15" stroke="#f8fbff" stroke-width="3" stroke-linecap="round"/></g></svg>';
+ }
+ function row(item,i){
+  if(i===6)return '<div class="bm-row bm-card-row" data-row="6">'+tasks.map((name,j)=>'<button type="button" class="bm-task" data-task="'+j+'" aria-pressed="'+(j===0)+'"><span class="bm-task-icon">'+smallDoc()+'</span><strong>'+attr(taskTitle(j))+'</strong><span>V6.0 · '+name+'</span><small>零部件工程师</small></button>').join('')+'</div>';
+  if(i===5)return '<div class="bm-row bm-unit-row" data-row="5">'+item.nodes.map((name,j)=> j>=2&&j<=4?'<button type="button" class="bm-unit bm-path" data-unit="'+(j-2)+'" aria-label="业务单元，'+taskTitle(j-2)+'" aria-pressed="'+(j===2)+'">'+cube()+'<span>'+name+'</span></button>':'<div class="bm-unit">'+cube()+'<span>'+name+'</span></div>').join('')+'<div class="bm-count"><strong>867</strong><span>个业务单元</span></div></div>';
+  return '<button type="button" class="bm-row bm-example-row'+(i===3?' bm-role-row':'')+'" data-row="'+i+'" aria-label="查看'+item.label+'"><span class="bm-tiles" style="--tiles:'+item.nodes.length+'">'+item.nodes.map((name,j)=>'<span class="bm-tile '+(j===item.focus?'bm-path':'')+(item.sub?' bm-role':'')+'">'+(item.sub?'<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="5" r="3"/><path d="M3 18v-2a7 7 0 0 1 14 0v2"/></svg>':'')+'<span>'+name+'</span>'+(item.sub?'<small>'+item.sub[j]+'</small>':'')+'</span>').join('')+'</span>'+(i===3?'<span class="bm-count bm-roles"><strong>31</strong><span>个活动</span><small>多角色</small></span>':'')+'</button>';
+ }
+ function heading(i){
+  return '<button type="button" class="bm-panel-title" data-bm-stage="'+i+'" aria-pressed="'+(i===0)+'"><span>'+stages[i]+'</span><svg viewBox="0 0 14 16" aria-hidden="true"><path d="m3 3 5 5-5 5"/></svg></button>';
+ }
+ function arch(){
+  return '<div class="bm-arch-rows">'+groups.map(([start,count,group])=>'<div class="bm-group" style="grid-row:'+(start+1)+'/span '+count+'"><span>'+group+'</span></div>').join('')+data.map((item,i)=>'<button class="bm-level" style="grid-row:'+(i+1)+'" type="button" data-level="'+i+'" aria-pressed="'+(i===0)+'"><span><b>L'+(i+1)+'</b><small>'+item.label+'</small></span>'+architectureRow(i)+'</button>').join('')+'</div>';
+ }
+ function mock(k){
+  const pieces={
+   plan:'<div class="bm-gantt" aria-hidden="true"><i></i><i></i><i></i><i></i></div>',
+   flow:'<div class="bm-mini-flow"><span>上游输入</span><i>→</i><span>作业</span><i>→</i><span>成果</span></div>',
+   template:'<div class="bm-doc-shape">'+smallDoc()+'<span>交付模板</span></div>',
+   check:'<div class="bm-checks"><span>✓　设计要求</span><span>✓　格式与完整性</span><span>○　提交校审</span></div>',
+   standard:'<div class="bm-book"><i></i><i></i><i></i></div>',
+   practice:'<div class="bm-book"><i></i><i></i><i></i></div>'
+  };
+  return pieces[k];
+ }
+ function taskPanel(){
+  return '<div class="bm-work"><div class="bm-work-head"><span>任务执行</span><b data-task-title>'+taskTitle(0)+'</b><small><span data-task-object>'+tasks[0]+'</span> · 零部件工程师</small></div><div class="bm-work-grid">'+features.map(([k,name],i)=>'<button type="button" class="bm-feature bm-'+k+'" aria-pressed="false" data-feature="'+i+'"><strong>'+name+'</strong>'+mock(k)+'</button>').join('')+'</div><div class="bm-work-foot"><span>事前　·　事中　·　事后</span><a href="#project">进入项目中心 ↗</a></div></div>';
+ }
+ function markup(){
+  return `<div class="bm-root" data-bm-root>
+    <header class="bm-lead"><h1>业务单元：<span>有序传承，有序进化</span></h1>
+      <p>梳理流程架构、解构业务流程，拆解业务单元，通过业务单元标准化执行与协同串联，形成完整流程链，确保流程目标的逐级传递与价值实现，保证产品竞争力提升！</p></header>
+    <div class="bm-board">
+      <div class="bm-columns">
+        <div class="bm-panel bm-arch">${heading(0)}${arch()}</div>
+        <div class="bm-panel bm-example">${heading(1)}<div class="bm-rows"><svg class="bm-wires" aria-hidden="true"></svg>${data.map(row).join('')}</div></div>
+        <div class="bm-panel bm-execute">${heading(2)}${taskPanel()}</div>
+        <div class="bm-panel bm-value">${heading(3)}<div class="bm-product">${car()}<div class="bm-value-copy"><strong>完整产品</strong><span>目标逐级传递</span><span>标准化执行</span><span>研发成果有序集成</span></div></div></div>
+      </div>
+      <div class="bm-console">
+        <div class="bm-current" role="status"><span data-bm-level>L1 · 流程分类</span><p data-bm-copy>${data[0].copy}</p></div>
+        <div class="bm-controls"><button type="button" class="bm-icon-button" data-bm-reset aria-label="回到起点" title="回到起点"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 3v7h7"/></svg></button>
+         <button type="button" class="bm-play" data-bm-run>播放演进 <svg class="ico" aria-hidden="true"><use href="#play"/></svg></button>
+         <button type="button" class="bm-next" data-bm-next>下一步 <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button></div>
+      </div>
+      <p class="bm-source">产品诞生流程案例 · 31 个活动、867 个业务单元为原材料示例规模。任务卡和执行界面为交互示意。</p>
+    </div>
+  </div>`;
+ }
+ function bind(root,clean){
+  const $=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)];
+  const run=$('[data-bm-run]'),next=$('[data-bm-next]');
+  const panels=all('[data-bm-stage]'),levels=all('[data-level]'),rows=all('[data-row]'),units=all('[data-unit]'),cards=all('[data-task]'),items=all('[data-feature]');
+  let step=0,task=0,feature=-1,timer=0;
+  const active=(el,on)=>el.setAttribute('aria-pressed',String(on));
+  const playText=on=>run.innerHTML=on?'暂停 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>':(step===8?'重播':'播放演进')+' <svg class="ico" aria-hidden="true"><use href="#play"/></svg>';
+  function stop(){clearInterval(timer);timer=0;playText(false)}
+  function drawWires(){
+   const host=$('.bm-rows'),svg=$('.bm-wires'),b=host.getBoundingClientRect();
+   if(!b.width||!b.height)return;
+   svg.setAttribute('viewBox','0 0 '+b.width+' '+b.height);
+   const xy=(el,out)=>{const r=el.getBoundingClientRect();return [r.left-b.left+r.width/2,(out?r.bottom:r.top)-b.top]};
+   const paths=[];
+   function link(from,to,focused=false){
+    if(!from||!to)return;
+    const [x,y]=xy(from,true),[ex,ey]=xy(to,false),mid=(ey+y)/2;
+    const color=focused?'#d6a83e':'#a7bfdf';
+    paths.push('<path d="M'+x+' '+y+'V'+mid+'H'+ex+'V'+ey+'" stroke="'+color+'" fill="none" stroke-width="'+(focused?'1.35':'1')+'" opacity="'+(focused?'.95':'.6')+'"/>');
+   }
+   for(let i=0;i<4;i++){
+    const parent=rows[i].querySelector('.bm-path');
+    rows[i+1].querySelectorAll('.bm-tile').forEach(child=>link(parent,child,child.classList.contains('bm-path')));
+   }
+   units.forEach((el,j)=>{link(rows[4].querySelector('.bm-path'),el,true);link(el,cards[j],j===task)});
+   svg.innerHTML=paths.join('');
+  }
+  function show(i){
+   step=i;feature=-1;
+   root.dataset.position=String(step);
+   const stage=step<3?0:step<7?1:step===7?2:3;
+   panels.forEach((b,j)=>active(b,j===stage));levels.forEach((b,j)=>active(b,j===step));
+   rows.forEach((r,j)=>r.classList.toggle('bm-row-active',step===j));
+   items.forEach(b=>active(b,false));
+   const result=[['任务执行','将业务单元的流程计划、执行标准、输入输出、工作流、最佳实践、作业模板及设计自查，完整地带入设计师的具体任务。'],['产品竞争力提升','业务单元标准化执行、协同串联起来，组成完整的产品诞生流程。执行中的最佳实践可以回到业务单元，在下次开发中继续复用。']];
+   $('[data-bm-level]').textContent=i<7?'L'+(i+1)+' · '+data[i].label:result[i-7][0];
+   $('[data-bm-copy]').textContent=i<7?data[i].copy:result[i-7][1];
+   next.innerHTML=(i===8?'回到开头':'下一步')+' <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg>';
+   if(i===8)stop();else if(!timer)playText(false);
+  }
+  function chooseTask(i,go=true){
+   task=i;units.forEach((b,j)=>active(b,j===task));cards.forEach((b,j)=>active(b,j===task));
+   $('[data-task-title]').textContent=taskTitle(i);$('[data-task-object]').textContent=tasks[i];
+   drawWires();
+   if(go){stop();show(7);$('[data-bm-level]').textContent='任务实例 · '+taskTitle(i);$('[data-bm-copy]').textContent='同一套作业定义结合'+tasks[i]+'的项目实例，形成具体任务。直接点击作业窗口中的模块，可以查看任务要继承哪些能力。'}
+  }
+  panels.forEach((b,i)=>b.onclick=()=>{stop();show([0,3,7,8][i])});
+  levels.forEach((b,i)=>b.onclick=()=>{stop();show(i)});
+  rows.forEach((r,i)=>{if(i<5)r.onclick=()=>{stop();show(i)}});
+  units.forEach((b,i)=>b.onclick=()=>chooseTask(i));
+  cards.forEach((b,i)=>b.onclick=()=>chooseTask(i));
+  items.forEach((b,i)=>b.onclick=()=>{stop();show(7);feature=i;items.forEach((x,j)=>active(x,j===feature));$('[data-bm-level]').textContent=features[i][1];$('[data-bm-copy]').textContent=features[i][2]});
+  next.onclick=()=>{stop();show((step+1)%9)};
+  $('[data-bm-reset]').onclick=()=>{stop();chooseTask(0,false);show(0)};
+  run.onclick=()=>{if(timer)return stop();if(step===8)show(0);playText(true);timer=setInterval(()=>show(Math.min(8,step+1)),2600)};
+  if('IntersectionObserver' in window){const observer=new IntersectionObserver(([e])=>{if(!e.isIntersecting)stop()});observer.observe(root);clean.push(()=>observer.disconnect())}
+  if('ResizeObserver' in window){const observer=new ResizeObserver(drawWires);observer.observe($('.bm-rows'));clean.push(()=>observer.disconnect())}
+  clean.push(stop);
+  chooseTask(0,false);show(0);drawWires();
+ }
+ return {markup,bind};
+})();
 ;(()=>{
 const stories={
  creation:['设计任务书',creationTour.mechanism],
- business:['电磁方案设计',[
- ['定义作业','把专业判断放进业务单元','专家明确由谁设计、需要哪些输入、最终交付什么。项目团队可以按这份定义组织工作。',['专业流程','电磁方案设计','方案交付物']],
- ['配置规则','明确检查什么、依据什么','专家为电磁方案配置判断对象、输入参数和适用条件，交由专业人员审核。',['判断对象','输入参数','适用条件']],
- ['带入项目','执行任务时按规则检查','审核通过的规则进入模型中心规则库，关联方案交付物。设计师在项目中执行任务时，按本次参数检查方案。',['审核入库','关联交付物','检查项目方案']]]],
+ business:['车轮设计任务书',[
+ ['自上而下，拆解流程','整车目标怎样传到车轮设计师手里？','从企业战略确定产品目标，沿着产品诞生流程逐层拆解。比如整车要减重，底盘专业就要把分配给车轮的质量目标写进设计任务书。',['流程分类','流程组','流程','子流程','业务活动','业务单元','任务']],
+ ['自下而上，核对实际作业','拿一份真实交付物，倒推工作边界','从下游收到的任务书往回看。谁提供质量目标？谁有能力编制？谁负责校审？把现场需要的角色、资料和交接关系补回流程。',['试验工程师','零部件工程师','整车与底盘团队']],
+ ['定义可复用的业务单元','一份任务书，交到什么程度才算完成？','把输入来源、作业指导、标准工时、模板和校审要求放在一起。工程师接到任务，就知道该用哪份资料、按什么标准交付。',['输入物','角色与能力','作业指导','交付与校审']],
+ ['进入项目，持续改进','同一套做法，落到不同项目','项目中心按实际零件和团队分工生成任务。若评审中反复发现质量目标缺少单位，专业团队就把单位检查补进校审清单，供后续项目沿用。',['业务单元','项目任务','校审反馈','改进清单']]]],
  model:['制动盘',[
  ['定义对象','整车目标逐级分解','整车和系统工程师把目标落实到制动系统。零件设计师结合 BOM，定义制动盘需要承载的设计指标。',['整车性能目标','制动系统方案','制动盘设计指标']],
  ['构建要素','把设计条件落实到参数','设计师明确厚度等要素的来源和约束，梳理与关联零件的匹配关系。',['制动盘厚度','接口与匹配约束','制动钳']],
@@ -1728,7 +2187,7 @@ function card([title,copy,object,states,rows],k,link){
 const controls='<div class="tour-bar"><button data-run>播放</button><button data-next>下一步 →</button><button data-reset>重置</button></div>';
 const scenes={
  portal:['个人工作的','统一入口','打开工作日历，今天先处理什么？','进入车轮任务','查看审批','核对项目与零件，带着上游输入进入设计任务书编制页。','查看待审交付物，按审批职责给出意见。','先分清任务和审批，再进入对应的工作。'],
- business:['把专业经验变成','作业规则','电磁方案设计规则，什么时候生效？','刚完成配置','审核并关联交付物','专家定义判断对象、参数和条件，提交专业审核。','规则进入模型中心规则库，执行任务时依据本次参数检查方案。','专家维护规则，项目团队按实际对象展开任务。'],
+ business:['让研发流程','落到每项作业','电磁方案设计规则，什么时候生效？','刚完成配置','审核并关联交付物','专家定义判断对象、参数和条件，提交专业审核。','规则进入模型中心规则库，执行任务时依据本次参数检查方案。','业务单元，让专业经验有序传承、有序进化。'],
  creation:['自己动手，','让研发业务结构化','','','','','','从一份任务书开始，逐步积累研发数据。'],
  model:['让设计参数','参与计算','制动盘厚度调整后，下一步看什么？','重新计算重量','检查零件匹配','用新的厚度运行重量计算，比较结果与目标，再决定是否采用。','设计师核对制动钳的配合条件。跨零件联动计算仍是后续方向。','设计师调整输入，专业人员持续维护计算方法。'],
  standard:['让标准条款','进入设计作业','找到一条试验方法，能直接用吗？','适用条件一致','适用条件有差异','选用已有方法，在当前任务中核实本次试验的判定要求。','比对零件和试验条件的差异，由专业人员确认适用范围。','编写人维护条款，执行人判断适用范围。'],
@@ -1748,7 +2207,7 @@ function sequence(el,selector,paint,clean){
  run.onclick=()=>{
   if(timer)return stop();
   if(i===buttons.length-1)show(0);
-  run.textContent='暂停';timer=setInterval(()=>show(i+1),3600)
+  run.textContent='暂停';timer=setInterval(()=>show(i+1),el.querySelector('.unit-map')?7600:3600)
  };
  next.onclick=()=>{stop();show((i+1)%buttons.length)};
  el.querySelector('[data-reset]').onclick=()=>{stop();delete el.mm;delete el.draft;show(0)};
@@ -1771,18 +2230,27 @@ function clipData(key){
  if(pos<0)return;
  return JSON.parse(src.slice(src.indexOf('{',pos),src.indexOf('}',pos)+1));
 }
+const unitGuide=()=>`<details class="unit-guide"><summary>业务单元拆到多细才合适？<span>八项判断原则</span></summary>
+<p>以车轮设计为例，“填写质量目标”只是一个步骤。“编制车轮设计任务书”有明确的责任角色、输入和可验收的成果，可以独立交给一名工程师完成。</p>
+<dl>${[
+ ['独立','这项工作能否单独交付，并为下游提供价值？'],['解耦','换一条开发流程，还能复用同一项工作吗？'],
+ ['稳定','这是一类反复出现的工作吗？'],['完整','从接收输入到交付成果，边界是否清楚？'],
+ ['能力','由哪个角色负责，需要什么专业能力？'],['时效','标准工时和交付周期是否明确？'],
+ ['质量','依据哪些技术标准和工作标准验收？'],['迭代','发现共性问题后，谁来改进作业要求？']
+].map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')}</dl></details>`;
 window.renderCenter=(view,p)=>{
  const s=showcases[p.id],t=scenes[p.id],mediaMap=JSON.parse($('caseMedia').textContent),img=mediaMap[p.id],clean=[];
  if(view.contains($('examples')))view.after($('examples'));
  const clip=relatedClips[p.id];
- const creation=p.id==='creation';
- const labels=['运行机制','产品亮点','产品演示','应用价值'];
+ const creation=p.id==='creation',business=p.id==='business';
+ const labels=[p.id==='business'?'核心理念':'运行机制','产品亮点','产品演示','应用价值'];
  view.innerHTML=`<div class="center-nav"><div><strong>${p.name}</strong>${labels.map(l=>'<button>'+l+'</button>').join('')}</div></div>
- <div class="case-area ${creation?'ct':''}">
+ <div class="case-area ${creation?'ct':business?'biz-area':''}">
  ${creation?creationTour.markup(mediaMap):`
- <section data-part><div class="center-lead"><div><small>${p.name}的定位</small><h1>${t[0]}<span>${t[1]}</span></h1></div><div><h3>${s.title}</h3><p>${s.line}</p></div></div>
- <div class="center-flow"><div><small>运行机制</small>${p.steps.map((a,i)=>`<button data-phase="${i}"><i>0${i+1}</i><span><b>${a[0]}</b><em>${a[2]}</em></span><span>↗</span></button>`).join('')}</div>
- <div class="center-stage"><div class="scene" aria-live="polite"></div>${controls}</div></div></section>
+ <section data-part>${business?businessMap.markup()+`<details class="bm-method"><summary>了解业务单元的双向梳理方法与八项拆解原则</summary><div class="center-flow"><div><small>${p.id==='business'?'业务单元的形成与应用':'运行机制'}</small>${p.steps.map((a,i)=>`<button data-phase="${i}"><i>0${i+1}</i><span><b>${a[0]}</b><em>${a[2]}</em></span><span>↗</span></button>`).join('')}</div>
+ <div class="center-stage"><div class="scene" aria-live="polite"></div>${controls}</div></div>${unitGuide()}</details>`:`<div class="center-lead"><div><small>${p.name}的定位</small><h1>${t[0]}<span>${t[1]}</span></h1></div><div><h3>${s.title}</h3><p>${s.line}</p></div></div>
+ <div class="center-flow"><div><small>${p.id==='business'?'业务单元的形成与应用':'运行机制'}</small>${p.steps.map((a,i)=>`<button data-phase="${i}"><i>0${i+1}</i><span><b>${a[0]}</b><em>${a[2]}</em></span><span>↗</span></button>`).join('')}</div>
+ <div class="center-stage"><div class="scene" aria-live="polite"></div>${controls}</div></div>`}</section>
  <section data-part class="center-high">${s.cards.map((c,i)=>card(c,i,i===({business:1,portal:0,standard:1}[p.id])?s.link:null)).join('')}</section>
  <section class="case-media" data-part><small>产品演示　·　情境模拟</small><h2>${t[2]}</h2>
  <div class="decision">${centerFigures.lab(p.id)}<div class="cf-options"><button>${t[3]}</button><button>${t[4]}</button></div><p aria-live="polite"></p></div>
@@ -1806,6 +2274,7 @@ window.renderCenter=(view,p)=>{
    clean.push(()=>{video.pause();video.removeAttribute('src');video.load()});
   }else video.parentElement.hidden=true;
  }
+ if(business)businessMap.bind(view.querySelector('[data-bm-root]'),clean);
  const flow=view.querySelector('.center-flow');
  sequence(flow,'[data-phase]',i=>{
   const a=p.steps[i];
@@ -1865,14 +2334,6 @@ window.renderCenter=(view,p)=>{
  render(18);
 })();
 ;(()=>{
- const challenges=[...document.querySelectorAll('.challenge')];
- window.revealChallenge=function(current){
-   challenges.forEach(button=>{
-     const expanded=button===current&&button.getAttribute('aria-expanded')!=='true';
-     button.setAttribute('aria-expanded',String(expanded));
-     $(button.getAttribute('aria-controls')).hidden=!expanded;
-   });
- };
  if('IntersectionObserver' in window){
    const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle('rest',!e.isIntersecting)));
    document.querySelectorAll('.act').forEach(section=>observer.observe(section));
@@ -2547,92 +3008,130 @@ window.renderCenter=(view,p)=>{
   pictures.forEach((pic,j)=>{pic.classList.toggle('hq-current',j===i);pic.setAttribute('aria-hidden',String(j!==i))});
  });
  speed(0,false);
- // 实际值从 2023 年 9 月起逐月标注，计划只使用图上明确标出的节点。
- const actual=[2834,2880,3102,3401,3465,4006,4324,4581,4817,4862,4715,6221,6053,6523,6888,9317];
- const goals={3:1800,9:3000,15:5000},last=actual.length-1;
- const month=i=>i<4?'2023 年 '+(i+9)+' 月':'2024 年 '+(i-3)+' 月';
+ // 月份从 start 起连续排列。空值不补零，不从图中曲线反推人数。
+ const teams=[
+  {name:'红旗研发',color:'#c42542',start:[2023,5],limit:12000,step:3000,
+   values:[1202,1288,1535,2693,2833,3312,3648,3408,
+    3465,4006,4324,4581,4817,4862,4715,6221,6053,6523,6888,9317,
+    9100,8645,8679,8772,9910,9550,8896,9905,8977,9911,8878,9896,
+    8866,9900,9785,9648,9732,10414,11236],
+   goals:{13:3000,19:5000,25:6500},
+   keys:[13,19,25,37,38],labels:[0,7,13,19,25,29,38],small:[0,19,38],
+   ticks:[0,7,13,19,25,31,38],short:[0,10,20,30,38],
+   note:''},
+  {name:'中汽新能',color:'#b77405',start:[2025,4],limit:600,step:150,
+   values:[18,23,29,48,131,122,158,224,264,226,252,285,273,274,330,290],
+   goals:{},reference:500,from:12,
+   keys:[0,8,14,15],labels:[0,4,8,11,14,15],small:[0,8,14],
+   ticks:[0,2,4,6,8,10,12,15],short:[0,4,8,12,15],
+   note:'蓝色虚线为原图标出的 500 人参考线。'}
+ ];
  const chart=ref('chart'),slider=ref('months'),run=ref('run'),dataButton=ref('table-button'),dataBox=ref('trend-table');
- const goalBtns=[...second.querySelectorAll('[data-goal]')];
- const narrow=matchMedia('(max-width:650px)');
- let left,right,firstY,base,sx,sy,w,h,position=last,playing=false,seen=false,raf=0;
- const red='#c42542',blue='#185fc9',ink='#526b8c';
+ const switches=[...second.querySelectorAll('[data-team]')],narrow=matchMedia('(max-width:650px)');
+ let team,actual,goals,last,latest,goalBtns,left,right,base,sx,sy,w,h,position,playing=false,seen=false,raf=0;
+ const blue='#185fc9',ink='#526b8c';
+ const dateParts=i=>{
+   const offset=team.start[1]-1+i;
+   return [team.start[0]+Math.floor(offset/12),offset%12+1];
+ };
+ const month=i=>dateParts(i).join(' 年 ')+' 月';
+ const stamp=i=>{const [y,m]=dateParts(i);return y+'.'+String(m).padStart(2,'0')};
+ const blank='未标注';
  const text=(x,y,value,size=15,c=ink,anchor='middle',weight=460)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="${weight}" fill="${c}">${value}</text>`;
  function draw(){
-  const mobile=narrow.matches;
-  w=mobile?360:1200;h=mobile?303:380;
-  left=mobile?44:74;right=w-(mobile?26:47);firstY=mobile?28:35;base=h-(mobile?53:64);
+  const mobile=narrow.matches,color=team.color;
+  w=mobile?360:1200;h=mobile?292:380;
+  left=mobile?42:74;right=w-(mobile?24:47);base=h-(mobile?53:64);
+  const firstY=mobile?26:34;
   sx=i=>left+(right-left)*i/last;
-  sy=n=>base-(base-firstY)*n/10000;
+  sy=n=>base-(base-firstY)*n/team.limit;
   chart.setAttribute('viewBox',`0 0 ${w} ${h}`);
   slider.style.left='calc('+(100*left/w)+'% - 7px)';
   slider.style.width='calc('+(100*(right-left)/w)+'% + 14px)';
-  let grid='',labels='',points='',plan='',path='';
-  for(let v=0;v<=10000;v+=2000){
+  let grid='',labels='',points='',plan='',line='',area='',start=0;
+  for(let v=0;v<=team.limit;v+=team.step){
    grid+=text(left-10,sy(v)+5,fmt(v),mobile?10:14,ink,'end')+
     `<path d="M${left} ${sy(v)}H${right}" stroke="#dce5f1" stroke-dasharray="${v?'4 6':'none'}"></path>`;
   }
-  const year=sx(3.5);
-  grid+='<path d="M'+year+' '+firstY+'V'+base+'" stroke="#bfcee2" stroke-dasharray="3 6"></path>';
-  const ticks=mobile?[0,3,6,9,12,15]:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+  if(team.reference){
+   const y=sy(team.reference),x=sx(team.from);
+   plan=`<path d="M${x} ${y}H${right}" stroke="${blue}" stroke-width="2" stroke-dasharray="5 4"/>`+text(right,y-8,'500',mobile?11:15,blue,'end',600);
+  }
   actual.forEach((v,i)=>{
-   const x=sx(i),y=sy(v);
-   path+=(i?' L':'M')+x+' '+y;
-   if(ticks.includes(i)){
-    const label=mobile?(i<4?'23.':'24.')+String(i<4?i+9:i-3).padStart(2,'0'):i===0?'2023.09':i===4?'2024.01':(i<4?i+9:i-3)+'月';
-    labels+=text(x,base+(mobile?21:28),label,mobile?10:14.5);
+   const x=sx(i);
+   if(dateParts(i)[1]===1)grid+=`<path d="M${sx(i-.5)} ${firstY}V${base}" stroke="#c6d5e7" stroke-dasharray="3 6"/>`;
+   if((mobile?team.short:team.ticks).includes(i))labels+=text(x,base+(mobile?21:28),mobile?stamp(i).slice(2):stamp(i),mobile?10:14.5);
+   if(v==null)return;
+   const y=sy(v);
+   if(actual[i-1]==null)start=i;
+   line+=(start===i?'M':'L')+x+' '+y;
+   if(actual[i+1]==null){
+    area+=`<path fill="url(#hq-fill)" d="${line} L${x} ${base}H${sx(start)}Z"/><path d="${line}" stroke="${color}" stroke-width="${mobile?2.2:3.6}" stroke-linejoin="round" fill="none"/>`;
+    line='';
    }
-   const flagged=i in goals;
-   points+=`<circle cx="${x}" cy="${y}" r="${mobile?3:5}" fill="white" stroke="${red}" stroke-width="${mobile?1.7:2.6}"></circle>`;
-   if(!mobile||flagged||i===0)points+='<g data-point="'+i+'">'+text(x,y-(mobile?11:17),fmt(v),mobile?11:15,red,'middle',flagged||i===0?640:500)+'</g>';
-   if(flagged){
-    const gy=sy(goals[i]),size=mobile?5:7;
-    plan+=`<path d="M${x} ${gy-size}l${size} ${size} -${size} ${size} -${size} -${size}Z" fill="${blue}"></path>`+text(x,gy+(mobile?16:24),fmt(goals[i]),mobile?10:15,blue,'middle',620);
+   const marked=(mobile?team.small:team.labels).includes(i);
+   const radius=mobile?(marked?3:1.7):(marked?5:3.4);
+   const anchor=i===last&&mobile?'end':i===0&&mobile?'start':'middle';
+   const label=marked?text(x,y-(mobile?12:17),fmt(v),mobile?11:16,color,anchor,610):'';
+   points+=`<g data-point="${i}"><circle cx="${x}" cy="${y}" r="${radius}" fill="white" stroke="${color}" stroke-width="${mobile?1.4:2}"/>${label}</g>`;
+   if(i in goals){
+    const gy=sy(goals[i]),size=mobile?4:7;
+    plan+=`<path d="M${x} ${gy-size}l${size} ${size} -${size} ${size} -${size} -${size}Z" fill="${blue}"/>`+text(x,gy+(mobile?16:23),fmt(goals[i]),mobile?10:15,blue,'middle',620);
    }
   });
   chart.innerHTML=`<defs>
-   <linearGradient id="hq-fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#da3049" stop-opacity=".21"></stop><stop offset="1" stop-color="#ed5e69" stop-opacity=".018"></stop></linearGradient>
-   <clipPath id="hq-reveal"><rect id="hq-mask" x="0" y="0" width="${w}" height="${h}"></rect></clipPath>
+   <linearGradient id="hq-fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="${color}" stop-opacity=".17"/><stop offset="1" stop-color="${color}" stop-opacity=".012"/></linearGradient>
+   <clipPath id="hq-reveal"><rect id="hq-mask" x="0" y="0" width="${w}" height="${h}"/></clipPath>
   </defs>${grid}${labels}
-  <g clip-path="url(#hq-reveal)">
-   <path fill="url(#hq-fill)" d="${path} L${right} ${base}H${left}Z"></path>
-   <path d="${path}" stroke="${red}" stroke-width="${mobile?2.5:4.4}" stroke-linejoin="round" fill="none"></path>
-  </g>
+  <g clip-path="url(#hq-reveal)">${area}</g>
   <g id="hq-points">${points}</g>
-  <path id="hq-guide" fill="none" stroke="${red}" stroke-width="1.3" stroke-dasharray="4 4" opacity=".64"></path>
+  <path id="hq-guide" fill="none" stroke="${color}" stroke-width="1.3" stroke-dasharray="4 4" opacity=".64"/>
   ${plan}
-  <g id="hq-dot"><circle r="${mobile?8:14}" fill="${red}" opacity=".16"></circle><circle fill="${red}" stroke="white" stroke-width="2" r="${mobile?4:7}"></circle></g>`;
+  <g id="hq-dot"><circle r="${mobile?8:14}" fill="${color}" opacity=".16"/><circle fill="${color}" stroke="white" stroke-width="2" r="${mobile?4:7}"/></g>`;
   seek(position,true);
+ }
+ function cursor(x,y){
+  ref('mask').setAttribute('width',playing?x+1:w);
+  ref('guide').setAttribute('d','M'+x+' '+(y??30)+'V'+base);
+  ref('dot').setAttribute('opacity',y==null?'0':'1');
+  if(y!=null)ref('dot').setAttribute('transform','translate('+x+' '+y+')');
  }
  function seek(i,force=false){
   const index=Math.max(0,Math.min(last,Math.round(i)));
-  const x=sx(index),y=sy(actual[index]);
-  ref('mask').setAttribute('width',playing?x+1:w);
-  ref('guide').setAttribute('d','M'+x+' '+y+'V'+base);
-  ref('dot').setAttribute('transform','translate('+x+' '+y+')');
+  const val=actual[index],goal=goals[index],previous=actual[index-1];
+  cursor(sx(index),val==null?null:sy(val));
   if(position===index&&!force)return;
   position=index;
-  ref('points').querySelectorAll('circle').forEach((el,i)=>el.setAttribute('opacity',playing&&i>index?'0':'1'));
   ref('points').querySelectorAll('[data-point]').forEach(el=>el.setAttribute('opacity',playing&&+el.dataset.point>index?'0':'1'));
-  const val=actual[index],goal=goals[index];
   ref('month').textContent=month(index)+' · 日登录峰值';
-  ref('uv').textContent=fmt(val);
-  const diff=val-goal;
-  ref('target-date').textContent=goal?'计划 '+fmt(goal)+' 人':index?'较上月':'首个标注月份';
-  ref('target-value').textContent=goal?'超出 '+fmt(diff)+' 人（'+(diff/goal*100).toFixed(1)+'%）':index?((val>=actual[index-1]?'增加 ':'减少 ')+fmt(Math.abs(val-actual[index-1]))+' 人'):'2023 年 9 月';
+  ref('uv').textContent=val==null?blank:fmt(val);
+  ref('uv').toggleAttribute('data-blank',val==null);
+  ref('unit').hidden=val==null;
+  let title='统计起点',detail=stamp(0);
+  if(val==null){
+   title='原图数据';detail='未标注人数';
+  }else if(goal){
+   const diff=val-goal;
+   title='计划 '+fmt(goal)+' 人';detail='超出 '+fmt(diff)+' 人（'+(diff/goal*100).toFixed(1)+'%）';
+  }else if(previous!=null){
+   title='较上月';detail=val===previous?'持平':(val>previous?'增加 ':'减少 ')+fmt(Math.abs(val-previous))+' 人';
+  }else if(index){title='较上月';detail='上月未标注'}
+  ref('target-date').textContent=title;
+  ref('target-value').textContent=detail;
   slider.value=String(index);
-  slider.setAttribute('aria-valuetext',month(index)+'，'+val+' 人'+(goal?'，计划 '+goal+' 人':''));
+  slider.setAttribute('aria-valuetext',team.name+'，'+month(index)+'，'+(val==null?blank:val+' 人')+(goal?'，计划 '+goal+' 人':''));
   goalBtns.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.goal===index)));
  }
  function stop(){
   cancelAnimationFrame(raf);playing=false;
   seek(position,true);
-  run.textContent=position===last?'重播增长曲线':'从头播放';
+  run.textContent=position===latest?'重播增长曲线':'从头播放';
  }
  function inspect(i){
-  seen=true;if(playing)stop();seek(i);run.textContent=position===last?'重播增长曲线':'从头播放';
+  seen=true;if(playing)stop();seek(i);run.textContent=position===latest?'重播增长曲线':'从头播放';
  }
  function replay(){
-  if(playing){inspect(last);return}
+  if(playing){inspect(latest);return}
   seen=true;playing=true;
   run.textContent='显示完整曲线';
   seek(0,true);
@@ -2640,14 +3139,11 @@ window.renderCenter=(view,p)=>{
   function advance(time){
    if(!playing)return;
    if(start===undefined)start=time;
-   const raw=Math.min(last,(time-start)/490),i=Math.floor(raw);
+   const raw=Math.min(latest,(time-start)*latest/6700),i=Math.floor(raw);
    seek(i);
-   if(i===last){stop();return}
+   if(i===latest){stop();return}
    const k=reduced.matches?0:Math.min(1,(raw-i)*1.45);
-   const x=sx(i+k),y=sy(actual[i]+(actual[i+1]-actual[i])*k);
-   ref('mask').setAttribute('width',x+1);
-   ref('dot').setAttribute('transform','translate('+x+' '+y+')');
-   ref('guide').setAttribute('d','M'+x+' '+y+'V'+base);
+   if(actual[i]!=null&&actual[i+1]!=null)cursor(sx(i+k),sy(actual[i]+(actual[i+1]-actual[i])*k));
    raf=requestAnimationFrame(advance);
   }
   raf=requestAnimationFrame(advance);
@@ -2659,20 +3155,46 @@ window.renderCenter=(view,p)=>{
  }
  chart.addEventListener('pointerdown',e=>{if(e.isPrimary){chart.setPointerCapture?.(e.pointerId);point(e)}});
  chart.addEventListener('pointermove',e=>{if((e.pointerType==='mouse'&&!playing)||chart.hasPointerCapture?.(e.pointerId))point(e)});
- chart.addEventListener('pointercancel',()=>{if(!playing)seek(last)});
+ chart.addEventListener('pointercancel',()=>{if(!playing)seek(latest)});
  slider.oninput=()=>inspect(+slider.value);
- goalBtns.forEach(b=>b.onclick=()=>inspect(+b.dataset.goal));
  run.onclick=replay;
- dataBox.innerHTML=table(['月份','实际峰值（人）','计划（人）'],actual.map((v,i)=>[month(i),fmt(v),goals[i]?fmt(goals[i]):'—']));
  dataButton.onclick=()=>{
-  if(playing)inspect(last);
+  if(playing)inspect(latest);
   dataBox.hidden=!dataBox.hidden;
   dataButton.setAttribute('aria-expanded',String(!dataBox.hidden));
   dataButton.textContent=dataBox.hidden?'逐月数据':'收起数据';
   if(!dataBox.hidden)dataBox.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
  };
+ function choose(n){
+  if(teams[n]===team)return;
+  if(playing)stop();
+  team=teams[n];
+  actual=team.values;goals=team.goals;last=actual.length-1;
+  latest=last;
+  while(actual[latest]==null)latest--;
+  position=latest;
+  slider.max=String(last);
+  press(switches,n);
+  second.style.setProperty('--uv-color',team.color);
+  ref('actual-label').textContent=team.name+'实际';
+  ref('plan-label').textContent=team.reference?'参考线':'计划节点';
+  ref('plan-label').classList.toggle('hq-reference',!!team.reference);
+  ref('shortcuts').innerHTML=team.keys.map(i=>'<button type="button" data-goal="'+i+'">'+stamp(i)+'</button>').join('');
+  goalBtns=[...second.querySelectorAll('[data-goal]')];
+  goalBtns.forEach(b=>b.onclick=()=>inspect(+b.dataset.goal));
+  dataBox.innerHTML=table(['月份',team.name+'实际（人）',team.reference?'较上月（人）':'计划（人）'],actual.map((v,i)=>{
+    const change=v-actual[i-1];
+    return [stamp(i),v==null?'<span class="hq-gap">'+blank+'</span>':fmt(v),
+      team.reference?(i?(change>0?'+':'')+fmt(change):'—'):goals[i]?fmt(goals[i]):'—'];
+  }));
+  dataBox.scrollTop=0;
+  ref('source').innerHTML='<b>'+stamp(0)+' — '+stamp(last)+'</b>　按月统计日登录人数峰值（UV）。'+team.note;
+  draw();
+  run.textContent='重播增长曲线';
+ }
+ switches.forEach((b,i)=>b.onclick=()=>{seen=true;choose(i)});
  narrow.addEventListener('change',draw);
- draw();
+ choose(0);
  let arrived=false;
  if('IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
@@ -2681,12 +3203,12 @@ window.renderCenter=(view,p)=>{
    }
    if(e.target===second){
     if(e.intersectionRatio>=.45&&!seen&&!reduced.matches)replay();
-    if(!e.isIntersecting&&playing)inspect(last);
+    if(!e.isIntersecting&&playing)inspect(latest);
    }
   }),{threshold:[0,.24,.45]});
   observer.observe(first);observer.observe(second);
  }
- document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)inspect(last)});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)inspect(latest)});
 })();
 </script>
 <script type="text/plain" id="project-src">\u003c!doctype html>
@@ -4592,112 +5114,102 @@ document.addEventListener('click', event=>{
 \u003c/script>\u003c/body>\u003c/html>
 </script>
 
-<div id="filmModal" class="film-modal" hidden role="dialog" aria-modal="true" aria-labelledby="filmTitle">
- <div class="film-backdrop" data-close></div>
- <div class="film-panel">
-  <div class="film-head">
-   <div class="film-id"><span id="filmSeq">01 / 03</span><b id="filmTitle">流程皮</b><span id="filmTag" class="film-tag">业务中心</span></div>
-   <button id="filmClose" type="button" aria-label="关闭视频">×</button>
-  </div>
-  <div class="film-stage"><video id="filmVideo" controls playsinline preload="none"></video></div>
-  <div class="film-foot">
-   <div class="film-text"><b id="filmNote"></b><p id="filmVoice"></p><small>设计师工作台产品发布会 · 原片节选　|　<span id="filmLabel"></span></small></div>
-   <div class="film-switch"><button id="filmPrev" type="button" aria-label="上一个痛点">← 上一个</button><button id="filmNext" type="button" aria-label="下一个痛点">下一个 →</button></div>
-  </div>
- </div>
-</div>
-<script id="painFilms" type="application/json">[{"name": "流程皮", "tag": "业务中心", "label": "流程皮与业务单元", "note": "管理要求与实际作业脱节。", "voice": "“流程里要求校审，可等到交付时，才发现漏了一步。”", "poster": "assets/media/painfilm_0_poster.jpg", "src": "assets/media/painfilm_0_src.mp4"}, {"name": "部门墙", "tag": "项目中心", "label": "部门墙与项目主计划", "note": "专业之间协同依赖人工传递。", "voice": "“设计方案已经改了，试验那边拿到的是哪一版？”", "poster": "assets/media/painfilm_1_poster.jpg", "src": "assets/media/painfilm_1_src.mp4"}, {"name": "文档山", "tag": "创作中心", "label": "文档山与结构化模板", "note": "研发成果沉在文件里，数据难以复用。", "voice": "“找到了上个项目的报告，可这个参数当初是怎么算出来的？”", "poster": "assets/media/painfilm_2_poster.jpg", "src": "assets/media/painfilm_2_src.mp4"}]</script>
-<script>
-;(()=>{
- const g=id=>document.getElementById(id);
- const challenges=[...document.querySelectorAll('.challenge')];
- const films=JSON.parse(g('painFilms').textContent);
- const modal=g('filmModal'),video=g('filmVideo'),title=g('filmTitle'),tag=g('filmTag'),
-       seq=g('filmSeq'),note=g('filmNote'),voiceEl=g('filmVoice'),label=g('filmLabel'),
-       prev=g('filmPrev'),next=g('filmNext'),closeBtn=g('filmClose');
- const reveal=window.revealChallenge;
- const canHover=matchMedia('(hover:hover) and (pointer:fine)');
- let index=-1,timer=null,hovering=-1;
-
- // 每个卡片建立一个悬停静音预演层
- const previews=challenges.map((b,i)=>{
-   const box=document.createElement('span');
-   box.className='hover-film';
-   const v=document.createElement('video');
-   v.muted=true;v.playsInline=true;v.loop=true;v.preload='none';
-   v.setAttribute('aria-hidden','true');
-   const tip=document.createElement('span');
-   tip.className='hover-tip';
-   tip.textContent='点击看完整 ▶';
-   box.append(v,tip);
-   b.appendChild(box);
-   return {v,ready:false};
- });
- function stopHover(keep){
-   clearTimeout(timer);timer=null;
-   previews.forEach((p,i)=>{
-     if(i===keep)return;
-     p.v.parentElement.parentElement.classList.remove('hovering');
-     p.v.pause();
-   });
-   hovering=-1;
- }
- function startHover(i){
-   if(!canHover.matches||!modal.hidden)return;
-   stopHover(i);
-   const p=previews[i],b=challenges[i],f=films[i];
-   if(!p.ready){p.v.poster=f.poster;p.v.src=f.src;p.ready=true;}
-   b.classList.add('hovering');
-   hovering=i;
-   try{p.v.currentTime=0}catch(e){}
-   p.v.play?.()?.catch(()=>{});
- }
- challenges.forEach((b,i)=>{
-   b.addEventListener('mouseenter',()=>{clearTimeout(timer);timer=setTimeout(()=>startHover(i),350)});
-   b.addEventListener('mouseleave',()=>{clearTimeout(timer);if(hovering===i)stopHover(-1)});
- });
-
- function load(i){
-   index=(i+films.length)%films.length;
-   const f=films[index];
-   title.textContent=f.name;tag.textContent=f.tag;
-   seq.textContent='0'+(index+1)+' / 0'+films.length;
-   note.textContent=f.note;voiceEl.textContent=f.voice;label.textContent=f.label;
-   video.pause();
-   video.poster=f.poster;
-   video.src=f.src;
-   video.load();
-   video.muted=true;
-   video.play?.()?.catch(()=>{});
- }
- function open(i){
-   stopHover();
-   modal.hidden=false;
-   document.body.classList.add('film-open');
-   load(i);
-   reveal?.(challenges[index]);
- }
- function close(){
-   if(modal.hidden)return;
-   video.pause();video.removeAttribute('src');video.load();
-   modal.hidden=true;
-   document.body.classList.remove('film-open');
-   reveal?.(null);
- }
- challenges.forEach((b,i)=>b.addEventListener('click',()=>{
-   if(b.getAttribute('aria-expanded')==='true'&&!modal.hidden&&index===i){close();return;}
-   open(i);
- }));
- closeBtn.addEventListener('click',close);
- modal.addEventListener('click',e=>{if(e.target.hasAttribute('data-close'))close()});
- prev.addEventListener('click',()=>load(index-1));
- next.addEventListener('click',()=>load(index+1));
- document.addEventListener('keydown',e=>{
-   if(modal.hidden)return;
-   if(e.key==='Escape')close();
-   else if(e.key==='ArrowLeft')load(index-1);
-   else if(e.key==='ArrowRight')load(index+1);
- });
+<script>;(()=>{
+  const byId=id=>document.getElementById(id);
+  const stage=byId('reel'), clips=Array.from(stage.querySelectorAll('video'));
+  const choices=Array.from(document.querySelectorAll('.take button'));
+  const toggle=byId('reelToggle'), next=byId('reelNext'), seek=byId('reelSeek'), expand=byId('reelExpand');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let current=0, visible=false, intent=!reduced.matches, request=0;
+  const film=()=>clips[current];
+  const clock=n=>'00:'+String(Math.floor(n||0)).padStart(2,'0');
+  function refresh(){
+    const v=film(), playing=!v.paused&&!v.ended;
+    stage.classList.toggle('playing',playing);
+    toggle.setAttribute('aria-label',playing?'暂停':'播放');
+    byId('reelClock').textContent=clock(v.currentTime);
+    byId('reelLength').textContent=Number.isFinite(v.duration)?clock(v.duration):'–:––';
+    seek.disabled=!Number.isFinite(v.duration);
+    seek.value=String(Math.round(1000*v.currentTime/v.duration)||0);
+    seek.style.setProperty('--fill',Number(seek.value)/10+'%');
+    seek.setAttribute('aria-valuetext',clock(v.currentTime)+' / '+byId('reelLength').textContent);
+  }
+  function sync(){
+    const v=film(), token=++request;
+    if(!intent||document.hidden||(!visible&&!document.fullscreenElement&&!v.webkitDisplayingFullscreen)){
+      v.pause();
+    }else{
+      v.muted=true;
+      v.play()?.catch(()=>{
+        if(token===request){intent=false;refresh()}
+      });
+    }
+    refresh();
+  }
+  function playPause(){intent=film().paused;sync()}
+  function select(index,automatic=false){
+    if(index===current){playPause();return}
+    const last=film();
+    last.pause();
+    last.hidden=true;
+    current=index;
+    const v=film();
+    v.hidden=false;
+    v.currentTime=0;
+    v.preload='auto';
+    choices.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+    intent=!automatic||!reduced.matches;
+    sync();
+  }
+  function advance(automatic=false){select((current+1)%clips.length,automatic)}
+  clips.forEach((v,i)=>{
+    v.muted=true;
+    choices[i].addEventListener('click',()=>select(i));
+    v.addEventListener('click',playPause);
+    for(const event of ['timeupdate','loadedmetadata','play','pause','error']){
+      v.addEventListener(event,()=>{if(i===current)refresh()});
+    }
+    v.addEventListener('ended',()=>{
+      if(current!==i)return;
+      if(!intent||reduced.matches||v.webkitDisplayingFullscreen){intent=false;refresh();return}
+      advance(true);
+    });
+  });
+  seek.addEventListener('input',()=>{
+    const v=film();
+    if(Number.isFinite(v.duration))v.currentTime=v.duration*Number(seek.value)/1000;
+    refresh();
+  });
+  toggle.addEventListener('click',playPause);
+  next.addEventListener('click',()=>advance());
+  function showScreen(){
+    const full=document.fullscreenElement===stage||document.webkitFullscreenElement===stage;
+    expand.setAttribute('aria-label',full?'退出全屏':'全屏播放');
+    expand.querySelector('path').setAttribute('d',full?'M4 9h5V4m6 0v5h5m0 6h-5v5M9 20v-5H4':'M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5');
+  }
+  expand.addEventListener('click',async()=>{
+    try{
+      if(document.fullscreenElement)await document.exitFullscreen();
+      else if(document.webkitFullscreenElement)document.webkitExitFullscreen();
+      else if(stage.requestFullscreen)await stage.requestFullscreen();
+      else if(stage.webkitRequestFullscreen)stage.webkitRequestFullscreen();
+      else film().webkitEnterFullscreen?.();
+    }catch{film().webkitEnterFullscreen?.()}
+  });
+  expand.hidden=!(stage.requestFullscreen||stage.webkitRequestFullscreen||film().webkitEnterFullscreen);
+  for(const e of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(e,showScreen);
+  document.addEventListener('visibilitychange',sync);
+  window.addEventListener('pagehide',()=>film().pause());
+  window.addEventListener('pageshow',sync);
+  reduced.addEventListener?.('change',()=>{if(reduced.matches){intent=false;sync()}});
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(([entry])=>{
+      visible=entry.intersectionRatio>=.2;
+      sync();
+    },{threshold:[0,.2]});
+    observer.observe(stage);
+  }else{visible=true}
+  sync();
 })();
 </script>
 </body></html>
